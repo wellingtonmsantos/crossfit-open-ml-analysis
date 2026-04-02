@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(BASE=\"/c/Users/Wellington Santos/Desktop/dados-tcc-mba-BACKUP-2026-02-26\" echo \"=== Estrutura final ===\" find \"$BASE\" -not -path \"*/\\\\.*\")"
+    ]
+  }
+}

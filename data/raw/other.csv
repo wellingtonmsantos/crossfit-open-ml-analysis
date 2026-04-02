@@ -1,0 +1,284 @@
+id,workout_name,workout_type,time_cap,partner_workout,cycle_number,number_of_rounds,movement,count_male,count_female,unit,weight_male,weight_female,weight_unit
+3,Open 21.3 & 21.4,For time and For load,22 minutes,False,1,1,front squat,15,15,reps,95,65,lb
+3,Open 21.3 & 21.4,For time and For load,22 minutes,False,1,1,toes-to-bar,30,30,reps,0,0,lb
+3,Open 21.3 & 21.4,For time and For load,22 minutes,False,1,1,thruster,15,15,reps,95,65,lb
+3,Open 21.3 & 21.4,For time and For load,22 minutes,False,2,1,front squat,15,15,reps,95,65,lb
+3,Open 21.3 & 21.4,For time and For load,22 minutes,False,2,1,chest-to-bar pull-up,30,30,reps,0,0,lb
+3,Open 21.3 & 21.4,For time and For load,22 minutes,False,2,1,thruster,15,15,reps,95,65,lb
+3,Open 21.3 & 21.4,For time and For load,22 minutes,False,3,1,front squat,15,15,reps,95,65,lb
+3,Open 21.3 & 21.4,For time and For load,22 minutes,False,3,1,bar muscle-up,30,30,reps,0,0,lb
+3,Open 21.3 & 21.4,For time and For load,22 minutes,False,3,1,thruster,15,15,reps,95,65,lb
+3,Open 21.3 & 21.4,For time and For load,22 minutes,False,4,1,deadlift,1,1,reps,max,max,lb
+3,Open 21.3 & 21.4,For time and For load,22 minutes,False,4,1,clean,1,1,reps,max,max,lb
+3,Open 21.3 & 21.4,For time and For load,22 minutes,False,4,1,hang clean,1,1,reps,max,max,lb
+3,Open 21.3 & 21.4,For time and For load,22 minutes,False,4,1,jerk,1,1,reps,max,max,lb
+20,Open 23.2,AMRAP and For load,20 minutes,False,1,max,burpee pull-up,5*round_number,5*round_number,reps,0,0,lb
+20,Open 23.2,AMRAP and For load,20 minutes,False,1,max,shuttle run,10,10,reps,0,0,lb
+20,Open 23.2,AMRAP and For load,20 minutes,False,2,1,thruster,1,1,reps,max,max,lb
+26,Fight Gone Bad,For total reps,17 minutes,False,1,3,wall ball shots,max,max,reps,20,14,lb
+26,Fight Gone Bad,For total reps,17 minutes,False,1,3,sumo deadlift high-pull,max,max,reps,75,55,lb
+26,Fight Gone Bad,For total reps,17 minutes,False,1,3,box jumps,max,max,reps,0,0,lb
+26,Fight Gone Bad,For total reps,17 minutes,False,1,3,push press,max,max,reps,75,55,lb
+26,Fight Gone Bad,For total reps,17 minutes,False,1,3,row,max,max,calories,0,0,lb
+31,Open 14.2,For reps,None,False,1,max,overhead squat,10-10-12-12-14-14-16-16-18-18-20-20-22-22,10-10-12-12-14-14-16-16-18-18-20-20-22-22,reps,95,65,lb
+31,Open 14.2,For reps,None,False,1,max,chest-to-bar pull-up,10-10-12-12-14-14-16-16-18-18-20-20-22-22,10-10-12-12-14-14-16-16-18-18-20-20-22-22,reps,0,0,lb
+39,Open 15.1,AMRAP and For load,15 minutes,False,1,max,toes-to-bar,15,15,reps,0,0,lb
+39,Open 15.1,AMRAP and For load,15 minutes,False,1,max,deadlift,10,10,reps,115,75,lb
+39,Open 15.1,AMRAP and For load,15 minutes,False,1,max,snatch,5,5,reps,115,75,lb
+39,Open 15.1,AMRAP and For load,15 minutes,False,2,1,clean and jerk,1,1,reps,max,max,lb
+44,Open 17.3,For reps,24 minutes,False,1,3,chest-to-bar pull-up,6,6,reps,0,0,lb
+44,Open 17.3,For reps,24 minutes,False,1,3,squat snatch,6,6,reps,95,65,lb
+44,Open 17.3,For reps,24 minutes,False,2,3,chest-to-bar pull-up,7,7,reps,0,0,lb
+44,Open 17.3,For reps,24 minutes,False,2,3,squat snatch,5,5,reps,135,95,lb
+44,Open 17.3,For reps,24 minutes,False,3,3,chest-to-bar pull-up,8,8,reps,0,0,lb
+44,Open 17.3,For reps,24 minutes,False,3,3,squat snatch,4,4,reps,185,135,lb
+44,Open 17.3,For reps,24 minutes,False,4,3,chest-to-bar pull-up,9,9,reps,0,0,lb
+44,Open 17.3,For reps,24 minutes,False,4,3,squat snatch,3,3,reps,225,155,lb
+44,Open 17.3,For reps,24 minutes,False,5,3,chest-to-bar pull-up,10,10,reps,0,0,lb
+44,Open 17.3,For reps,24 minutes,False,5,3,squat snatch,2,2,reps,245,175,lb
+44,Open 17.3,For reps,24 minutes,False,6,3,chest-to-bar pull-up,11,11,reps,0,0,lb
+44,Open 17.3,For reps,24 minutes,False,6,3,squat snatch,1,1,reps,265,185,lb
+79,Open 18.2 & 18.2a,For time and For load,12 minutes,False,1,10,dumbbell squat,round_number,round_number,reps,2x50,2x35,lb
+79,Open 18.2 & 18.2a,For time and For load,12 minutes,False,1,10,bar facing burpee,round_number,round_number,reps,0,0,lb
+79,Open 18.2 & 18.2a,For time and For load,12 minutes,False,2,1,clean,1,1,rep,max,max,lb
+106,Recovery Day,For total calories,34 minutes,False,1,3,air bike,max,max,calories,0,0,lb
+106,Recovery Day,For total calories,34 minutes,False,1,3,rest,2,2,minutes,0,0,lb
+106,Recovery Day,For total calories,34 minutes,False,1,3,row,max,max,calories,0,0,lb
+106,Recovery Day,For total calories,34 minutes,False,1,3,rest,2,2,minutes,0,0,lb
+106,Recovery Day,For total calories,34 minutes,False,1,3,ski erg,max,max,calories,0,0,lb
+106,Recovery Day,For total calories,34 minutes,False,1,3,rest,2,2,minutes,0,0,lb
+110,Frankenwod,For reps,None,True,1,4,run,200,200,meters,0,0,lb
+110,Frankenwod,For reps,None,True,1,4,double-under,50,50,reps,0,0,lb
+110,Frankenwod,For reps,None,True,2,4,squat clean,max,max,reps,135,95,lb
+110,Frankenwod,For reps,None,True,3,4,handstand push-up,max,max,reps,0,0,lb
+114,Popeye,For time,None,False,1,3,curl,30,30,reps,25,15,lb
+114,Popeye,For time,None,False,1,3,strict press,30,30,reps,25,15,lb
+114,Popeye,For time,None,False,1,3,lateral raise,30,30,reps,25,15,lb
+114,Popeye,For time,None,False,1,3,hammer curl,30,30,reps,25,15,lb
+114,Popeye,For time,None,False,1,3,upright row,30,30,reps,25,15,lb
+114,Popeye,For time,None,False,1,3,push press,30,30,reps,25,15,lb
+114,Popeye,For time,None,False,1,3,curl,30,30,reps,25,15,lb
+132,I Go You Go,For time,None,True,1,20,bar facing burpee,3,3,reps,0,0,lb
+132,I Go You Go,For time,None,True,1,20,power clean,3,3,reps,x,x,lb
+132,I Go You Go,For time,None,True,1,20,front squat,3,3,reps,x,x,lb
+132,I Go You Go,For time,None,True,1,20,push jerk,3,3,reps,x,x,lb
+132,I Go You Go,For time,None,True,1,20,bar facing burpee,3,3,reps,0,0,lb
+178,The Ghost,For total reps,23 minutes,False,1,6,row,max,max,calories,0,0,lb
+178,The Ghost,For total reps,23 minutes,False,1,6,burpee,max,max,reps,0,0,lb
+178,The Ghost,For total reps,23 minutes,False,1,6,double-under,max,max,reps,0,0,lb
+189,Death Swing,For time,None,False,1,1,russian kettlebell swing,300,300,reps,24,16,kg
+189,Death Swing,For time,None,False,2,N/A,burpee,round_number,round_number,reps,0,0,kg
+191,The Fire Chief,EMOM,18 minutes,False,1,6,burpee,6,6,reps,0,0,lb
+191,The Fire Chief,EMOM,18 minutes,False,1,6,alternating dumbbell snatch,18,18,reps,50,35,lb
+191,The Fire Chief,EMOM,18 minutes,False,1,6,toes-to-bar,7,7,reps,0,0,lb
+191,The Fire Chief,EMOM,18 minutes,False,1,6,goblet squat,9,9,reps,50,35,lb
+199,Step Anaerobics,EMOM,12 minutes,False,1,6,burpee,10-12-14-16-18-20,10-12-14-16-18-20,reps,0,0,lb
+199,Step Anaerobics,EMOM,12 minutes,False,1,6,box step-up,max,max,reps,0,0,lb
+200,Fortitude,EMOM,30 minutes,False,1,15,row,15,12,calories,0,0,lb
+200,Fortitude,EMOM,30 minutes,False,1,15,burpee,15,15,reps,0,0,lb
+202,Telliskivi,For time and AMRAP,35 minutes,False,1,1,run,1000,1000,meters,0,0,lb
+202,Telliskivi,For time and AMRAP,35 minutes,False,2,max,burpee,5,5,reps,0,0,lb
+202,Telliskivi,For time and AMRAP,35 minutes,False,2,max,wall ball shot,10,10,reps,20,14,lb
+202,Telliskivi,For time and AMRAP,35 minutes,False,2,max,row,15,15,calories,0,0,lb
+202,Telliskivi,For time and AMRAP,35 minutes,False,2,max,sandbag lunge,20,20,reps,60,40,lb
+202,Telliskivi,For time and AMRAP,35 minutes,False,2,max,sit-up,25,25,reps,0,0,lb
+202,Telliskivi,For time and AMRAP,35 minutes,False,2,max,farmer's carry,30,30,meters,2x50,2x35,lb
+202,Telliskivi,For time and AMRAP,35 minutes,False,3,1,run,1000,1000,meters,0,0,lb
+207,Swole-tel,EMOM and AMRAP,12 minutes,False,1,3,dumbbell row,15,15,reps,2x30,2x30,lb
+207,Swole-tel,EMOM and AMRAP,12 minutes,False,1,3,push-up,10,10,reps,0,0,lb
+207,Swole-tel,EMOM and AMRAP,12 minutes,False,2,3,dumbbell row,10,10,reps,2x40,2x40,lb
+207,Swole-tel,EMOM and AMRAP,12 minutes,False,2,3,push-up,10,10,reps,0,0,lb
+207,Swole-tel,EMOM and AMRAP,12 minutes,False,3,3,dumbbell row,5,5,reps,2x45,2x45,lb
+207,Swole-tel,EMOM and AMRAP,12 minutes,False,3,3,push-up,10,10,reps,0,0,lb
+207,Swole-tel,EMOM and AMRAP,12 minutes,False,4,1,dumbbell row,max,max,reps,2x30,2x30,lb
+232,Bertha,For time,None,False,1,1,burpee,100,100,reps,0,0,kg
+232,Bertha,For time,None,False,2,N/A,dumbbell snatch,round_number,round_number,reps,24,16,lb
+237,Flint,For reps,30 minutes,False,1,5,ski erg,20,20,calories,0,0,lb
+237,Flint,For reps,30 minutes,False,1,5,burpee,20,20,reps,0,0,lb
+237,Flint,For reps,30 minutes,False,1,5,row,20,20,calories,0,0,lb
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,1,8,dead curl,1,1,reps,2x20,2x16,kg
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,1,8,strict press,1,1,reps,2x20,2x16,kg
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,1,8,bent over row,1,1,reps,2x20,2x16,kg
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,1,8,left renegade row,1,1,reps,2x20,2x16,kg
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,1,8,right renegade row,1,1,reps,2x20,2x16,kg
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,1,8,deadlift,1,1,reps,2x20,2x16,kg
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,1,8,dead curl,1,1,reps,2x20,2x16,kg
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,1,8,strict press,1,1,reps,2x20,2x16,kg
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,1,8,bent over row,1,1,reps,2x20,2x16,kg
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,1,8,left renegade row,1,1,reps,2x20,2x16,kg
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,1,8,right renegade row,1,1,reps,2x20,2x16,kg
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,1,8,deadlift,1,1,reps,2x20,2x16,kg
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,2,max,dead curl,1,1,reps,2x20,2x16,kg
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,2,max,strict press,1,1,reps,2x20,2x16,kg
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,2,max,bent over row,1,1,reps,2x20,2x16,kg
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,2,max,left renegade row,1,1,reps,2x20,2x16,kg
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,2,max,right renegade row,1,1,reps,2x20,2x16,kg
+257,Asgard Strength,EMOM and AMRAP,19 minutes,False,2,max,deadlift,1,1,reps,2x20,2x16,kg
+266,Dead by Burpees & Thrusters,For reps,None,False,1,max,burpee,5,5,reps,0,0,lb
+266,Dead by Burpees & Thrusters,For reps,None,False,1,max,thruster,round_number,round_number,reps,x,x,lb
+296,"Devil In, Devil Out",For time,None,False,1,1,devil press,15,15,reps,x,x,lb
+296,"Devil In, Devil Out",For time,None,False,2,3,burpee,8,8,reps,0,0,lb
+296,"Devil In, Devil Out",For time,None,False,2,3,dumbbell snatch,12,12,reps,x,x,lb
+296,"Devil In, Devil Out",For time,None,False,2,3,toes-to-bar,16,16,reps,0,0,lb
+296,"Devil In, Devil Out",For time,None,False,3,1,devil press,15,15,reps,x,x,lb
+315,Melt Programming Metcon 01/17/2024,EMOM,40 minutes,False,1,8,air squat,24,24,reps,0,0,lb
+315,Melt Programming Metcon 01/17/2024,EMOM,40 minutes,False,1,8,push up,24,24,reps,0,0,lb
+315,Melt Programming Metcon 01/17/2024,EMOM,40 minutes,False,1,8,straight leg sit-up,24,24,reps,0,0,lb
+315,Melt Programming Metcon 01/17/2024,EMOM,40 minutes,False,1,8,reverse lunge,24,24,reps,0,0,lb
+315,Melt Programming Metcon 01/17/2024,EMOM,40 minutes,False,1,8,run,300,200,meters,0,0,lb
+334,Smette,For time and AMRAP,None,True,1,1,row,4000,3000,meters,0,0,lb
+334,Smette,For time and AMRAP,None,True,2,max,toes-to-bar,5,5,reps,0,0,lb
+334,Smette,For time and AMRAP,None,True,2,max,wall ball shot,10,10,reps,20,14,lb
+334,Smette,For time and AMRAP,None,True,2,max,push-up,15,15,reps,0,0,lb
+239,Michael Kiefer,EMOM,20 minutes,False,1,10,bench press,5,5,reps,0.65*1RM,0.65*1RM,lb
+239,Michael Kiefer,EMOM,20 minutes,False,1,10,hand-release push-up,8,8,reps,0,0,lb
+377,Jeffrey Palazzo,EMOM,None,False,1,max,deadlift,round_number,round_number,reps,0.60*1RM,0.60*1RM,lb
+362,It's a Trap,For total calories,25 minutes,False,1,5,bike,max,max,calories,0,0,lb
+371,Break Up/Make Up,EMOM and For time,None,True,1,max,push press,round_number,round_number,reps,125,85,lb
+371,Break Up/Make Up,EMOM and For time,None,True,1,max,burpee,round_number,round_number,reps,0,0,lb
+371,Break Up/Make Up,EMOM and For time,None,True,2,3,squat clean,5,5,reps,125,85,lb
+371,Break Up/Make Up,EMOM and For time,None,True,2,3,pull-up,10,10,reps,0,0,lb
+371,Break Up/Make Up,EMOM and For time,None,True,2,3,row,200,200,meters,0,0,lb
+371,Break Up/Make Up,EMOM and For time,None,True,3,3,l-sit,max,max,seconds,0,0,lb
+375,Painstorm I,For time and AMRAP,None,False,1,3,run,400,400,meters,0,0,pd
+375,Painstorm I,For time and AMRAP,None,False,1,3,kettlebell swing,21,21,reps,1.5,1,pd
+375,Painstorm I,For time and AMRAP,None,False,1,3,pull-up,12,12,reps,0,0,pd
+375,Painstorm I,For time and AMRAP,None,False,2,3,pull-up,10-20-40,10-20-40,reps,0,0,pd
+375,Painstorm I,For time and AMRAP,None,False,2,3,kettlebell swing,10-20-40,10-20-40,reps,1.5,1,pd
+375,Painstorm I,For time and AMRAP,None,False,2,3,push-up,15-30-60,15-30-60,reps,0,0,pd
+375,Painstorm I,For time and AMRAP,None,False,2,3,run,200-400-800,200-400-800,meters,0,0,pd
+375,Painstorm I,For time and AMRAP,None,False,3,1,single arm kettlebell snatch,max,max,reps,1.5,1,pd
+404,The Other Total,For total load,30 minutes,False,1,1,clean,1,1,rep,max,max,lb
+404,The Other Total,For total load,30 minutes,False,2,1,bench press,1,1,rep,max,max,lb
+404,The Other Total,For total load,30 minutes,False,3,1,overhead squat,1,1,rep,max,max,lb
+405,Body Pump,For time,None,False,1,5,single arm dumbbell strict press,15,15,reps,x,x,lb
+405,Body Pump,For time,None,False,1,5,dumbbell row,10,10,reps,x,x,lb
+405,Body Pump,For time,None,False,2,5,kettlebell swing,15,15,reps,x,x,lb
+405,Body Pump,For time,None,False,2,5,push-up,15,15,reps,0,0,lb
+427,Nightmare Before Christmas,For time,None,False,1,1,run,0-0-0-0-0-0-0-0-0-0-0-1200,0-0-0-0-0-0-0-0-0-0-0-1200,meters,0,0,lb
+427,Nightmare Before Christmas,For time,None,False,1,1,devil press,0-0-0-0-0-0-0-0-0-0-11-11,0-0-0-0-0-0-0-0-0-0-11-11,reps,x,x,lb
+427,Nightmare Before Christmas,For time,None,False,1,1,snatch to reverse lunge,0-0-0-0-0-0-0-0-0-10-10-10,0-0-0-0-0-0-0-0-0-10-10-10,reps,x,x,lb
+427,Nightmare Before Christmas,For time,None,False,1,1,dumbbell swing,0-0-0-0-0-0-0-0-9-9-9-9,0-0-0-0-0-0-0-0-9-9-9-9,reps,x,x,lb
+427,Nightmare Before Christmas,For time,None,False,1,1,alternating dumbbell snatch,0-0-0-0-0-0-0-8-8-8-8-8,0-0-0-0-0-0-0-8-8-8-8-8,reps,x,x,lb
+427,Nightmare Before Christmas,For time,None,False,1,1,deadlift,0-0-0-0-0-0-7-7-7-7-7-7,0-0-0-0-0-0-7-7-7-7-7-7,reps,x,x,lb
+427,Nightmare Before Christmas,For time,None,False,1,1,thruster,0-0-0-0-0-6-6-6-6-6-6-6,0-0-0-0-0-6-6-6-6-6-6-6,reps,x,x,lb
+427,Nightmare Before Christmas,For time,None,False,1,1,burpee,0-0-0-0-5-5-5-5-5-5-5-5,0-0-0-0-5-5-5-5-5-5-5-5,reps,0,0,lb
+427,Nightmare Before Christmas,For time,None,False,1,1,bent over row,0-0-0-4-4-4-4-4-4-4-4-4,0-0-0-4-4-4-4-4-4-4-4-4,reps,x,x,lb
+427,Nightmare Before Christmas,For time,None,False,1,1,push jerk,0-0-3-3-3-3-3-3-3-3-3-3,0-0-3-3-3-3-3-3-3-3-3-3,reps,x,x,lb
+427,Nightmare Before Christmas,For time,None,False,1,1,front squat,0-2-2-2-2-2-2-2-2-2-2-2,0-2-2-2-2-2-2-2-2-2-2-2,reps,x,x,lb
+427,Nightmare Before Christmas,For time,None,False,1,1,hang clean,1,1,reps,x,x,lb
+457,Mat Fraser,For total reps,10 minutes 30 seconds,False,1,1,assault bike,25,20,calories,0,0,lb
+457,Mat Fraser,For total reps,10 minutes 30 seconds,False,1,1,snatch,max,max,reps,75,55,lb
+457,Mat Fraser,For total reps,10 minutes 30 seconds,False,2,1,assault bike,23,18,calories,0,0,lb
+457,Mat Fraser,For total reps,10 minutes 30 seconds,False,2,1,snatch,max,max,reps,75,55,lb
+457,Mat Fraser,For total reps,10 minutes 30 seconds,False,3,1,assault bike,21,16,calories,0,0,lb
+457,Mat Fraser,For total reps,10 minutes 30 seconds,False,3,1,snatch,max,max,reps,75,55,lb
+457,Mat Fraser,For total reps,10 minutes 30 seconds,False,4,1,assault bike,19,14,calories,0,0,lb
+457,Mat Fraser,For total reps,10 minutes 30 seconds,False,4,1,snatch,max,max,reps,75,55,lb
+457,Mat Fraser,For total reps,10 minutes 30 seconds,False,5,1,assault bike,17,12,calories,0,0,lb
+457,Mat Fraser,For total reps,10 minutes 30 seconds,False,5,1,snatch,max,max,reps,75,55,lb
+463,Michelle,For time and Tabata,None,False,1,1,back squat,100,100,reps,95,65,lb
+480,Sweaty and Fun,For time,30 minutes,False,1,1,lateral burpee,100,100,reps,0,0,lb
+480,Sweaty and Fun,For time,30 minutes,False,1,1,box step-up,100,100,reps,0,0,lb
+480,Sweaty and Fun,For time,30 minutes,False,1,1,push-up,100,100,reps,0,0,lb
+480,Sweaty and Fun,For time,30 minutes,False,3,N/A,air squat,5,5,reps,0,0,lb
+480,Sweaty and Fun,For time,30 minutes,False,3,N/A,sit-up,5,5,reps,0,0,lb
+533,BSE WOD 3/14/24,For total meters,30 minutes,False,1,5,row,max,max,meters,0,0,lb
+533,BSE WOD 3/14/24,For total meters,30 minutes,False,1,5,bike,max,max,meters,0,0,lb
+533,BSE WOD 3/14/24,For total meters,30 minutes,False,1,5,run,max,max,meters,0,0,lb
+533,BSE WOD 3/14/24,For total meters,30 minutes,False,1,5,carry,max,max,meters,0,0,lb
+543,Task Tabata,For time,None,False,1,8,pull-up,max,max,reps,0,0,lb
+543,Task Tabata,For time,None,False,2,8,push-up,max,max,reps,0,0,lb
+543,Task Tabata,For time,None,False,3,8,sit-up,max,max,reps,0,0,lb
+543,Task Tabata,For time,None,False,4,8,air squat,max,max,reps,0,0,lb
+580,Melt Programming Metcon 02/19/2024,EMOM and For time,None,False,1,5,alternating dumbbell snatch,16,16,reps,50,35,lb
+580,Melt Programming Metcon 02/19/2024,EMOM and For time,None,False,1,5,ghd sit-up/toes-to-bar,16,16,reps,0,0,lb
+580,Melt Programming Metcon 02/19/2024,EMOM and For time,None,False,2,1,run,1,1,miles,0,0,lb
+580,Melt Programming Metcon 02/19/2024,EMOM and For time,None,False,3,3,row,21-15-9,21-15-9,reps,0,0,lb
+580,Melt Programming Metcon 02/19/2024,EMOM and For time,None,False,3,3,barbell shoulder-to-overhead,21-15-9,21-15-9,reps,115,80,lb
+612,Olympic Weightlifting Total,For total load,None,False,1,3,snatch,1,1,reps,max,max,lb
+612,Olympic Weightlifting Total,For total load,None,False,2,3,clean-and-jerk,1,1,reps,max,max,lb
+702,Frow Down,For time,None,False,1,5,row,21-15-9-15-21,21-15-9-15-21,calories,0,0,lb
+702,Frow Down,For time,None,False,1,5,air squat,21-15-9-15-21,21-15-9-15-21,reps,0,0,lb
+702,Frow Down,For time,None,False,1,5,burpee,21-15-9-15-21,21-15-9-15-21,reps,0,0,lb
+703,Partner VI,For time,45 minutes,True,1,1,run/row,500,500,meters,0,0,lb
+703,Partner VI,For time,45 minutes,True,2,4,rope climb,3,1,reps,0,0,lb
+703,Partner VI,For time,45 minutes,True,2,4,double dumbbell devil press,6,6,reps,70,50,lb
+703,Partner VI,For time,45 minutes,True,2,4,burpee box jump over,9,9,reps,0,0,lb
+703,Partner VI,For time,45 minutes,True,3,1,run/row,500,500,meters,0,0,lb
+703,Partner VI,For time,45 minutes,True,4,4,chest-to-bar pull-up,6,6,reps,0,0,lb
+703,Partner VI,For time,45 minutes,True,4,4,dumbbell burpee,12,12,reps,0,0,lb
+703,Partner VI,For time,45 minutes,True,4,4,box jump,18,18,reps,0,0,lb
+703,Partner VI,For time,45 minutes,True,5,1,run/row,500,500,meters,0,0,lb
+703,Partner VI,For time,45 minutes,True,6,4,bar muscle-up,9,3,reps,0,0,lb
+703,Partner VI,For time,45 minutes,True,6,4,one arm dumbbell snatch,18,18,reps,0,0,lb
+703,Partner VI,For time,45 minutes,True,6,4,box jump over,27,27,reps,0,0,lb
+712,Stairway to Heaven,For time,66 minutes,False,1,20,box step-ups,20,20,reps,40,30,lb
+712,Stairway to Heaven,For time,66 minutes,False,2,20,box step-ups,20,20,reps,40,30,lb
+712,Stairway to Heaven,For time,66 minutes,False,3,1,box step-ups,400,400,reps,0,0,lb
+303,Timothy Higgins,For time,None,False,1,6,deadlift,5,5,reps,0.70*1RM,0.70*1RM,lb
+303,Timothy Higgins,For time,None,False,1,6,toes-to-bars,5,5,reps,0,0,lb
+609,Coach Ivan 22/02/24,AMRAP,18 minutes,False,1,max,rope climb,1,1,reps,0,0,kg
+609,Coach Ivan 22/02/24,AMRAP,18 minutes,False,1,max,alternating kettlebell lunge + thruster,10,10,reps,20,16,kg
+426,5K Row,For time,None,False,1,1,row,5000,5000,meters,0,0,lb
+1278,Coach Ivan 15/02/24,AMRAP,18 minutes,False,1,max,dumbbell front rack lunge,20,20,reps,22.5,15,kg
+1278,Coach Ivan 15/02/24,AMRAP,18 minutes,False,1,max,box jump,15,15,reps,0,0,kg
+1278,Coach Ivan 15/02/24,AMRAP,18 minutes,False,1,max,dumbbell snatch,20,20,reps,22.5,15,kg
+1278,Coach Ivan 15/02/24,AMRAP,18 minutes,False,1,max,toes-to-bar,15,15,reps,0,0,kg
+1278,Coach Ivan 15/02/24,AMRAP,18 minutes,False,1,max,dumbbell burpee deadlift,20,20,reps,22.5,15,kg
+387,Coach Ivan 29/02/24,For time,20 minutes,False,1,1,hand-release push-up,100,100,reps,0,0,kg
+387,Coach Ivan 29/02/24,For time,20 minutes,False,2,N/A,cluster,3,3,reps,40,30,kg
+1110,Coach ivan 17/01/24,For load,None,False,1,7,snatch,5-5-3-3-1-1-1,5-5-3-3-1-1-1,reps,max,max,lb
+795,50211 Tribute WOD - Seriously?!,For total reps,24 minutes 30 seconds,False,1,3,battle ropes,max,max,reps,0,0,lb
+795,50211 Tribute WOD - Seriously?!,For total reps,24 minutes 30 seconds,False,1,3,sled push,max,max,meters,3x25,2x25,lb
+795,50211 Tribute WOD - Seriously?!,For total reps,24 minutes 30 seconds,False,1,3,sledge hammer on tire,max,max,reps,0,0,lb
+795,50211 Tribute WOD - Seriously?!,For total reps,24 minutes 30 seconds,False,1,3,tire flip,max,max,reps,0,0,lb
+795,50211 Tribute WOD - Seriously?!,For total reps,24 minutes 30 seconds,False,1,3,single-under,max,max,reps,0,0,lb
+795,50211 Tribute WOD - Seriously?!,For total reps,24 minutes 30 seconds,False,1,3,wall ball shot,max,max,reps,20,14,lb
+795,50211 Tribute WOD - Seriously?!,For total reps,24 minutes 30 seconds,False,1,3,weighted sit-up,max,max,reps,45,35,lb
+795,50211 Tribute WOD - Seriously?!,For total reps,24 minutes 30 seconds,False,1,3,alternating dumbbell hang snatch,max,max,reps,50,35,lb
+795,50211 Tribute WOD - Seriously?!,For total reps,24 minutes 30 seconds,False,1,3,ladder,max,max,reps,0,0,lb
+795,50211 Tribute WOD - Seriously?!,For total reps,24 minutes 30 seconds,False,1,3,american kettlebell swing,max,max,reps,50,35,lb
+1271,Trials,For time,None,False,1,1,devils press,8,8,reps,50,35,lb
+1271,Trials,For time,None,False,2,1,devils press,8,8,reps,50,35,lb
+1271,Trials,For time,None,False,2,1,box jump over,10,10,reps,0,0,lb
+1271,Trials,For time,None,False,3,1,devils press,8,8,reps,50,35,lb
+1271,Trials,For time,None,False,3,1,box jump over,10,10,reps,0,0,lb
+1271,Trials,For time,None,False,3,1,GHD sit-up,20,20,reps,0,0,lb
+1271,Trials,For time,None,False,4,1,devils press,8,8,reps,50,35,lb
+1271,Trials,For time,None,False,4,1,box jump over,10,10,reps,0,0,lb
+1271,Trials,For time,None,False,4,1,GHD sit-up,20,20,reps,0,0,lb
+1271,Trials,For time,None,False,4,1,dumbbell walking lunge step,30,30,reps,50,35,lb
+1271,Trials,For time,None,False,5,1,devils press,8,8,reps,50,35,lb
+1271,Trials,For time,None,False,5,1,box jump over,10,10,reps,0,0,lb
+1271,Trials,For time,None,False,5,1,GHD sit-up,20,20,reps,0,0,lb
+1271,Trials,For time,None,False,5,1,dumbbell walking lunge step,30,30,reps,50,35,lb
+1271,Trials,For time,None,False,5,1,wall ball,90,90,reps,20,14,lb
+1058,Dumbbell Unders,For time,None,False,1,3,dual dumbbell push jerk,21-15-9,21-15-9,reps,2x50,2x35,lb
+1058,Dumbbell Unders,For time,None,False,1,3,double-under,100-70-50,100-70-50,reps,0,0,lb
+1339,Melt programming metcon 01/30/2024,For time,None,False,1,1,run,800,800,meters,0,0,lb
+1339,Melt programming metcon 01/30/2024,For time,None,False,2,3,dumbbell alternating hang snatch,22-16-10,22-16-10,reps,50,30,lb
+1339,Melt programming metcon 01/30/2024,For time,None,False,2,3,burpee over dumbbell,22-16-10,22-16-10,reps,0,0,lb
+1339,Melt programming metcon 01/30/2024,For time,None,False,2,3,dumbbell single thruster,22-16-10,22-16-10,reps,50,30,lb
+1339,Melt programming metcon 01/30/2024,For time,None,False,3,1,run,400,400,meters,0,0,lb
+1339,Melt programming metcon 01/30/2024,For time,None,False,4,3,dumbbell alternating hang snatch,10-16-22,10-16-22,reps,50,30,lb
+1339,Melt programming metcon 01/30/2024,For time,None,False,4,3,burpee over dumbbell,10-16-22,10-16-22,reps,0,0,lb
+1339,Melt programming metcon 01/30/2024,For time,None,False,4,3,dumbbell single thruster,10-16-22,10-16-22,reps,50,30,lb
+1339,Melt programming metcon 01/30/2024,For time,None,False,5,1,run,800,800,meters,0,0,lb
+1038,Burn it down,For time,None,False,1,3,assault bike,30-20-10,30-20-10,calories,0,0,lb
+1038,Burn it down,For time,None,False,1,3,kettlebell swing,30-20-10,30-20-10,reps,1.5,1,pd
+927,One zone home wod 53,EMOM,None,False,1,max,shuttle run,10*round_number,10*round_number,meters,0,0,lb
+995,Death by Back Squats,EMOM,None,False,1,max,back squat,4+round_number,4+round_number,reps,0.70*1RM,0.70*1RM,lb
+1114,Durante Core 2,For time,None,False,1,5,arch rock,10,10,reps,0,0,N/A
+1114,Durante Core 2,For time,None,False,1,5,arch up,10,10,reps,0,0,N/A
+1114,Durante Core 2,For time,None,False,1,5,arch hold,10,10,seconds,0,0,N/A
+946,Dorian Medina,For time,None,False,1,3,wall ball,50,50,reps,20,14,lb
+946,Dorian Medina,For time,None,False,1,3,run,800,800,meters,0,0,lb
+1134,Full Body #10,EMOM,16 minutes,False,1,8,alternating dumbbell snatch,20,20,reps,50,35,lb
+1134,Full Body #10,EMOM,16 minutes,False,1,8,lateral up downs over dumbbells,12,12,reps,0,0,lb
+1102,Henry Miller Jr.,For time,None,False,1,1,overhead squat,50,50,reps,95,65,lb
+1102,Henry Miller Jr.,For time,None,False,2,N/A,pull-up,5,5,reps,0,0,lb
+1337,Grunt,For time,None,False,1,5,floor press,7,7,reps,x,x,lb
+1337,Grunt,For time,None,False,1,5,bent over row,7,7,reps,x,x,lb
+1337,Grunt,For time,None,False,1,5,box squat,7,7,reps,x,x,lb
+1337,Grunt,For time,None,False,1,5,deadlift,7,7,reps,x,x,lb

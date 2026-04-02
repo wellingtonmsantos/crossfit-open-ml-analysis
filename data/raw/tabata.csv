@@ -1,0 +1,69 @@
+id,workout_name,workout_type,time_cap,partner_workout,cycle_number,number_of_rounds,movement,count_male,count_female,unit,weight_male,weight_female,weight_unit
+235,Tabata This,Tabata,24 minutes,False,1,8,row,max,max,calories,0,0,lb
+235,Tabata This,Tabata,24 minutes,False,2,8,air squat,max,max,reps,0,0,lb
+235,Tabata This,Tabata,24 minutes,False,3,8,pull-up,max,max,reps,0,0,lb
+235,Tabata This,Tabata,24 minutes,False,4,8,push-up,max,max,reps,0,0,lb
+235,Tabata This,Tabata,24 minutes,False,5,8,sit-up,max,max,reps,0,0,lb
+280,Arm Killer,Tabata,40 minutes,False,1,8,curls,max,max,reps,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,1,8,static weight hold,10,10,seconds,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,2,8,strict presses,max,max,reps,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,2,8,static weight hold,10,10,seconds,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,3,8,bent over rows,max,max,reps,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,3,8,static weight hold,10,10,seconds,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,4,8,side lateral raises,max,max,reps,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,4,8,static weight hold,10,10,seconds,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,5,8,front lateral raises,max,max,reps,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,5,8,static weight hold,10,10,seconds,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,6,8,curls,max,max,reps,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,6,8,static weight hold,10,10,seconds,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,7,8,strict presses,max,max,reps,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,7,8,static weight hold,10,10,seconds,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,8,8,bent over rows,max,max,reps,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,8,8,static weight hold,10,10,seconds,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,9,8,side lateral raises,max,max,reps,5 lb,2.5 lb,N/A
+280,Arm Killer,Tabata,40 minutes,False,9,8,static weight hold,10,10,seconds,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,10,8,front lateral raises,max,max,reps,2x5,2x2.5,lb
+280,Arm Killer,Tabata,40 minutes,False,10,8,static weight hold,10,10,seconds,2x5,2x2.5,lb
+718,1LT S. Chase Prasnicki,Hero WOD,None,False,1,1,run,2,2,miles,0,0,lb
+718,1LT S. Chase Prasnicki,Hero WOD,None,False,2,6,burpee,max,max,reps,0,0,lb
+718,1LT S. Chase Prasnicki,Hero WOD,None,False,3,6,sit-up,max,max,reps,0,0,lb
+718,1LT S. Chase Prasnicki,Hero WOD,None,False,4,6,air squat,max,max,reps,0,0,lb
+718,1LT S. Chase Prasnicki,Hero WOD,None,False,5,6,push-up,max,max,reps,0,0,lb
+718,1LT S. Chase Prasnicki,Hero WOD,None,False,7,6,flutter kick,max,max,reps,0,0,lb
+718,1LT S. Chase Prasnicki,Hero WOD,None,False,8,6,mountain climber,max,max,reps,0,0,lb
+718,1LT S. Chase Prasnicki,Hero WOD,None,False,9,1,accumulated plank hold,210,210,seconds,0,0,lb
+897,Dumbbell Tabata Workout (Gym WOD #138),Tabata,24 minutes,False,1,8,goblet squat,max,max,reps,x,x,lb
+897,Dumbbell Tabata Workout (Gym WOD #138),Tabata,24 minutes,False,1,8,squat hold,10,10,seconds,x,x,lb
+897,Dumbbell Tabata Workout (Gym WOD #138),Tabata,24 minutes,False,2,8,shoulder press,max,max,reps,x,x,lb
+897,Dumbbell Tabata Workout (Gym WOD #138),Tabata,24 minutes,False,2,8,overhead hold,10,10,seconds,x,x,lb
+897,Dumbbell Tabata Workout (Gym WOD #138),Tabata,24 minutes,False,3,8,forward lunge,max,max,reps,x,x,lb
+897,Dumbbell Tabata Workout (Gym WOD #138),Tabata,24 minutes,False,3,8,lunge hold,10,10,seconds,x,x,lb
+897,Dumbbell Tabata Workout (Gym WOD #138),Tabata,24 minutes,False,4,8,reverse lunge,max,max,reps,x,x,lb
+897,Dumbbell Tabata Workout (Gym WOD #138),Tabata,24 minutes,False,4,8,lunge hold,10,10,seconds,x,x,lb
+897,Dumbbell Tabata Workout (Gym WOD #138),Tabata,24 minutes,False,5,8,push-up,max,max,reps,0,0,lb
+897,Dumbbell Tabata Workout (Gym WOD #138),Tabata,24 minutes,False,5,8,plank hold,10,10,seconds,0,0,lb
+1218,(Home)Work #43,Tabata,19 minutes,False,1,8,plank up-downs,max,max,reps,0,0,lb
+1218,(Home)Work #43,Tabata,19 minutes,False,2,8,plank hip dips,max,max,reps,0,0,lb
+1218,(Home)Work #43,Tabata,19 minutes,False,3,8,side plank dips (left),max,max,reps,0,0,lb
+1218,(Home)Work #43,Tabata,19 minutes,False,4,8,side plank dips (right),max,max,reps,0,0,lb
+1276,Stratus,Tabata,24 minutes,False,1,8,bike,max,max,calories,0,0,N/A
+1276,Stratus,Tabata,24 minutes,False,2,8,double-under,max,max,reps,0,0,lb
+1276,Stratus,Tabata,24 minutes,False,3,8,ghd sit-up,max,max,reps,0,0,lb
+1276,Stratus,Tabata,24 minutes,False,4,8,double-under,max,max,reps,0,0,lb
+1276,Stratus,Tabata,24 minutes,False,5,8,bike,max,max,calories,0,0,lb
+1306,Antipolis Home WOD 101,Tabata,14 minutes,False,1,8,dumbbell hang squat clean,20,20,seconds,2x20,2x15,lb
+1306,Antipolis Home WOD 101,Tabata,14 minutes,False,2,8,hand-release push-up,20,20,seconds,0,0,lb
+1306,Antipolis Home WOD 101,Tabata,14 minutes,False,3,8,dumbbell sit-up,20,20,seconds,20,15,lb
+996,Wod - Coach ivan 10/11/23,Tabata,19 minutes,False,1,8,deadlift,max,max,reps,90,70,kg
+996,Wod - Coach ivan 10/11/23,Tabata,19 minutes,False,2,8,hang power clean,max,max,reps,90,70,kg
+996,Wod - Coach ivan 10/11/23,Tabata,19 minutes,False,3,8,front squat,max,max,reps,40,35,kg
+996,Wod - Coach ivan 10/11/23,Tabata,19 minutes,False,4,8,push press,max,max,reps,40,35,kg
+930,Back to Origins,Tabata,19 minutes,False,1,8,wall ball shot,max,max,reps,20,14,lb
+930,Back to Origins,Tabata,19 minutes,False,2,8,american kettlebell swing,max,max,reps,50,35,lb
+930,Back to Origins,Tabata,19 minutes,False,3,8,box jump,max,max,reps,0,0,lb
+930,Back to Origins,Tabata,19 minutes,False,4,8,burpee,max,max,reps,0,0,lb
+1239,Tabata Fight Gone Bad,Tabata,20 minutes,False,1,8,wall ball shot,max,max,reps,20,14,lb
+1239,Tabata Fight Gone Bad,Tabata,20 minutes,False,2,8,sumo deadlift high-pull,max,max,reps,75,55,lb
+1239,Tabata Fight Gone Bad,Tabata,20 minutes,False,3,8,box jump,max,max,reps,0,0,lb
+1239,Tabata Fight Gone Bad,Tabata,20 minutes,False,4,8,push press,max,max,reps,75,55,lb
+1239,Tabata Fight Gone Bad,Tabata,20 minutes,False,5,8,row,max,max,calories,0,0,lb

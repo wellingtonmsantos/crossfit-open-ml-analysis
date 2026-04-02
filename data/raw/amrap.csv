@@ -1,0 +1,392 @@
+id,workout_name,workout_type,time_cap,partner_workout,cycle_number,number_of_rounds,movement,count_male,count_female,unit,weight_male,weight_female,weight_unit
+1,Open 24.2,AMRAP,20 minutes,False,1,max,row,300,300,meters,0,0,lb
+1,Open 24.2,AMRAP,20 minutes,False,1,max,deadlift,10,10,reps,185,125,lb
+1,Open 24.2,AMRAP,20 minutes,False,1,max,double-under,50,50,reps,0,0,lb
+6,Cindy,AMRAP,20 minutes,False,1,max,pull-up,5,5,reps,0,0,lb
+6,Cindy,AMRAP,20 minutes,False,1,max,push-up,10,10,reps,0,0,lb
+6,Cindy,AMRAP,20 minutes,False,1,max,air squat,15,15,reps,0,0,lb
+16,Open 12.1,AMRAP,7 minutes,False,1,max,burpee to a target,1,1,reps,0,0,lb
+17,Open 23.3,AMRAP,6/9/12 minutes,False,1,1,wall walk,5,5,reps,0,0,lb
+17,Open 23.3,AMRAP,6/9/12 minutes,False,1,1,double-under,50,50,reps,0,0,lb
+17,Open 23.3,AMRAP,6/9/12 minutes,False,1,1,snatch,15,15,reps,95,65,lb
+17,Open 23.3,AMRAP,6/9/12 minutes,False,1,1,wall walk,5,5,reps,0,0,lb
+17,Open 23.3,AMRAP,6/9/12 minutes,False,1,1,double-under,50,50,reps,0,0,lb
+17,Open 23.3,AMRAP,6/9/12 minutes,False,1,1,snatch,12,12,reps,135,95,lb
+17,Open 23.3,AMRAP,6/9/12 minutes,False,2,1,strict handstand push-up,20,20,reps,0,0,lb
+17,Open 23.3,AMRAP,6/9/12 minutes,False,2,1,double-under,50,50,reps,0,0,lb
+17,Open 23.3,AMRAP,6/9/12 minutes,False,2,1,snatch,9,9,reps,185,125,lb
+17,Open 23.3,AMRAP,6/9/12 minutes,False,3,1,strict handstand push-up,20,20,reps,0,0,lb
+17,Open 23.3,AMRAP,6/9/12 minutes,False,3,1,double-under,50,50,reps,0,0,lb
+17,Open 23.3,AMRAP,6/9/12 minutes,False,3,1,snatch,6,6,reps,225,155,lb
+21,The Chief,AMRAP,19 minutes,False,1,max,power clean,3,3,reps,135,95,lb
+21,The Chief,AMRAP,19 minutes,False,1,max,push-up,6,6,reps,0,0,lb
+21,The Chief,AMRAP,19 minutes,False,1,max,air squat,9,9,reps,0,0,lb
+21,The Chief,AMRAP,19 minutes,False,2,max,power clean,3,3,reps,135,95,lb
+21,The Chief,AMRAP,19 minutes,False,2,max,push-up,6,6,reps,0,0,lb
+21,The Chief,AMRAP,19 minutes,False,2,max,air squat,9,9,reps,0,0,lb
+21,The Chief,AMRAP,19 minutes,False,3,max,power clean,3,3,reps,135,95,lb
+21,The Chief,AMRAP,19 minutes,False,3,max,push-up,6,6,reps,0,0,lb
+21,The Chief,AMRAP,19 minutes,False,3,max,air squat,9,9,reps,0,0,lb
+21,The Chief,AMRAP,19 minutes,False,4,max,power clean,3,3,reps,135,95,lb
+21,The Chief,AMRAP,19 minutes,False,4,max,push-up,6,6,reps,0,0,lb
+21,The Chief,AMRAP,19 minutes,False,4,max,air squat,9,9,reps,0,0,lb
+21,The Chief,AMRAP,19 minutes,False,5,max,power clean,3,3,reps,135,95,lb
+21,The Chief,AMRAP,19 minutes,False,5,max,push-up,6,6,reps,0,0,lb
+21,The Chief,AMRAP,19 minutes,False,5,max,air squat,9,9,reps,0,0,lb
+22,Open 19.1,AMRAP,15 minutes,False,1,max,wall ball shot,19,19,reps,20,14,lb
+22,Open 19.1,AMRAP,15 minutes,False,1,max,row,19,19,calories,0,0,lb
+23,Open 23.1,AMRAP,14 minutes,False,1,max,row,60,60,calories,0,0,lb
+23,Open 23.1,AMRAP,14 minutes,False,1,max,toes-to-bar,50,50,reps,0,0,lb
+23,Open 23.1,AMRAP,14 minutes,False,1,max,wall ball shot,40,40,reps,20,14,lb
+23,Open 23.1,AMRAP,14 minutes,False,1,max,clean,30,30,reps,135,95,lb
+23,Open 23.1,AMRAP,14 minutes,False,1,max,muscle-up,20,20,reps,0,0,lb
+28,Open 22.1,AMRAP,15 minutes,False,1,max,wall walk,3,3,reps,0,0,lb
+28,Open 22.1,AMRAP,15 minutes,False,1,max,dumbbell snatch,12,12,reps,50,35,lb
+28,Open 22.1,AMRAP,15 minutes,False,1,max,box jump over,15,15,reps,0,0,lb
+32,Open 11.1,AMRAP,10 minutes,False,1,max,double-under,30,30,reps,0,0,lb
+32,Open 11.1,AMRAP,10 minutes,False,1,max,power snatch,15,15,reps,75,55,lb
+34,Open 14.3,AMRAP,8 minutes,False,1,max,deadlift,10,10,reps,135,95,lb
+34,Open 14.3,AMRAP,8 minutes,False,1,max,box jump,15,15,reps,0,0,lb
+34,Open 14.3,AMRAP,8 minutes,False,1,max,deadlift,15,15,reps,185,135,lb
+34,Open 14.3,AMRAP,8 minutes,False,1,max,box jump,15,15,reps,0,0,lb
+34,Open 14.3,AMRAP,8 minutes,False,1,max,deadlift,20,20,reps,225,155,lb
+34,Open 14.3,AMRAP,8 minutes,False,1,max,box jump,15,15,reps,0,0,lb
+34,Open 14.3,AMRAP,8 minutes,False,1,max,deadlift,25,25,reps,275,185,lb
+34,Open 14.3,AMRAP,8 minutes,False,1,max,box jump,15,15,reps,0,0,lb
+34,Open 14.3,AMRAP,8 minutes,False,1,max,deadlift,30,30,reps,315,205,lb
+34,Open 14.3,AMRAP,8 minutes,False,1,max,box jump,15,15,reps,0,0,lb
+34,Open 14.3,AMRAP,8 minutes,False,1,max,deadlift,35,35,reps,365,225,lb
+34,Open 14.3,AMRAP,8 minutes,False,1,max,box jump,15,15,reps,0,0,lb
+36,Open 18.1,AMRAP,20 minutes,False,1,max,toes-to-bar,8,8,reps,0,0,lb
+36,Open 18.1,AMRAP,20 minutes,False,1,max,dumbbell hang clean and jerk,10,10,reps,50,35,lb
+36,Open 18.1,AMRAP,20 minutes,False,1,max,row,14,12,calories,0,0,lb
+41,Open 20.2,AMRAP,20 minutes,False,1,max,dumbbell thruster,4,4,reps,2x50,2x35,lb
+41,Open 20.2,AMRAP,20 minutes,False,1,max,toes-to-bar,6,6,reps,0,0,lb
+41,Open 20.2,AMRAP,20 minutes,False,1,max,double-under,24,24,reps,0,0,lb
+46,Open 16.2,AMRAP,20 minutes,False,1,1,toes-to-bar,25,25,reps,0,0,lb
+46,Open 16.2,AMRAP,20 minutes,False,1,1,double-under,50,50,reps,0,0,lb
+46,Open 16.2,AMRAP,20 minutes,False,1,1,squat clean,15,15,reps,135,85,lb
+46,Open 16.2,AMRAP,20 minutes,False,2,1,toes-to-bar,25,25,reps,0,0,lb
+46,Open 16.2,AMRAP,20 minutes,False,2,1,double-under,50,50,reps,0,0,lb
+46,Open 16.2,AMRAP,20 minutes,False,2,1,squat clean,13,13,reps,185,115,lb
+46,Open 16.2,AMRAP,20 minutes,False,3,1,toes-to-bar,25,25,reps,0,0,lb
+46,Open 16.2,AMRAP,20 minutes,False,3,1,double-under,50,50,reps,0,0,lb
+46,Open 16.2,AMRAP,20 minutes,False,3,1,squat clean,11,11,reps,225,145,lb
+46,Open 16.2,AMRAP,20 minutes,False,4,1,toes-to-bar,25,25,reps,0,0,lb
+46,Open 16.2,AMRAP,20 minutes,False,4,1,double-under,50,50,reps,0,0,lb
+46,Open 16.2,AMRAP,20 minutes,False,4,1,squat clean,9,9,reps,275,175,lb
+46,Open 16.2,AMRAP,20 minutes,False,5,max,toes-to-bar,25,25,reps,0,0,lb
+46,Open 16.2,AMRAP,20 minutes,False,5,max,double-under,50,50,reps,0,0,lb
+46,Open 16.2,AMRAP,20 minutes,False,5,max,squat clean,7,7,reps,315,205,lb
+56,Open 17.2,AMRAP,12 minutes,False,1,max,dumbbell walking lunge,50,50,feet,50,35,lb
+56,Open 17.2,AMRAP,12 minutes,False,1,max,toe-to-bar,16-16-0-0,16-16-0-0,reps,0,0,lb
+56,Open 17.2,AMRAP,12 minutes,False,1,max,bar muscle-up,0-0-16-16,0-0-16-16,reps,0,0,lb
+56,Open 17.2,AMRAP,12 minutes,False,1,max,dumbbell power clean,8,8,reps,50,35,lb
+66,Open 16.1,AMRAP,20 minutes,False,1,max,overhead walking lunge,25,25,ft,95,65,lb
+66,Open 16.1,AMRAP,20 minutes,False,1,max,bar facing burpee,8,8,reps,0,0,lb
+66,Open 16.1,AMRAP,20 minutes,False,1,max,overhead walking lunge,25,25,ft,95,65,lb
+66,Open 16.1,AMRAP,20 minutes,False,1,max,chest-to-bar pull-up,8,8,reps,0,0,lb
+67,You Go I Go,AMRAP,12 minutes,True,1,max,burpee,7,7,reps,0,0,lb
+67,You Go I Go,AMRAP,12 minutes,True,1,max,assault air bike,6,4,calories,0,0,lb
+67,You Go I Go,AMRAP,12 minutes,True,1,max,right arm dumbbell hang clean and jerk,3,3,reps,50,35,lb
+67,You Go I Go,AMRAP,12 minutes,True,1,max,left arm dumbbell hang clean and jerk,3,3,reps,50,35,lb
+68,Open 13.1,AMRAP,17 minutes,False,1,1,burpee,40,40,reps,0,0,lb
+68,Open 13.1,AMRAP,17 minutes,False,1,1,snatch,30,30,reps,75,45,lb
+68,Open 13.1,AMRAP,17 minutes,False,1,1,burpee,30,30,reps,0,0,lb
+68,Open 13.1,AMRAP,17 minutes,False,1,1,snatch,30,30,reps,135,75,lb
+68,Open 13.1,AMRAP,17 minutes,False,1,1,burpee,20,20,reps,0,0,lb
+68,Open 13.1,AMRAP,17 minutes,False,1,1,snatch,30,30,reps,165,100,lb
+68,Open 13.1,AMRAP,17 minutes,False,1,1,burpee,10,10,reps,0,0,lb
+68,Open 13.1,AMRAP,17 minutes,False,1,1,snatch,max,max,reps,210,120,lb
+75,Laura,AMRAP,21 minutes,True,1,max,row,30,30,calories,0,0,lb
+75,Laura,AMRAP,21 minutes,True,1,max,burpee over rower,20,20,reps,0,0,lb
+75,Laura,AMRAP,21 minutes,True,1,max,power clean,10,10,reps,155,105,lb
+84,Open 13.2,AMRAP,10 minutes,False,1,max,shoulder-to-overhead,5,5,reps,115,75,lb
+84,Open 13.2,AMRAP,10 minutes,False,1,max,deadlift,10,10,reps,115,75,lb
+84,Open 13.2,AMRAP,10 minutes,False,1,max,box jump,15,15,reps,0,0,lb
+88,Open 13.5,AMRAP,None,False,1,max,thruster,15,15,reps,100,65,lb
+88,Open 13.5,AMRAP,None,False,1,max,chest-to-bar pull-up,15,15,reps,0,0,lb
+89,Open 15.4,AMRAP,8 minutes,False,1,max,handstand push-up,3*round_number,3*round_number,reps,0,0,lb
+89,Open 15.4,AMRAP,8 minutes,False,1,max,clean,3-3-3-6-6-6-9-9-9,3-3-3-6-6-6-9-9-9,reps,185,125,lb
+90,Quarterfinals 23.4,AMRAP,20 minutes,False,1,max,row,1000,1000,meters,0,0,lb
+90,Quarterfinals 23.4,AMRAP,20 minutes,False,1,max,ghd sit-up,50,50,reps,0,0,lb
+90,Quarterfinals 23.4,AMRAP,20 minutes,False,1,max,row,500,500,meters,0,0,lb
+90,Quarterfinals 23.4,AMRAP,20 minutes,False,1,max,v-up,25,25,reps,0,0,lb
+93,Nate,AMRAP,20 minutes,False,1,max,muscle-up,2,2,reps,0,0,lb
+93,Nate,AMRAP,20 minutes,False,1,max,handstand push-up,4,4,reps,0,0,lb
+93,Nate,AMRAP,20 minutes,False,1,max,kettlebell swing,8,8,reps,2,1.5,pd
+96,Open 13.4,AMRAP,7 minutes,False,1,max,clean-and-jerk,3*round_number,3*round_number,reps,135,95,lb
+96,Open 13.4,AMRAP,7 minutes,False,1,max,toes-to-bar,3*round_number,3*round_number,reps,0,0,lb
+104,Only 30 min,AMRAP,30 minutes,False,1,max,bar muscle-up,3,3,reps,0,0,lb
+104,Only 30 min,AMRAP,30 minutes,False,1,max,toes-to-bar,6,6,reps,0,0,lb
+104,Only 30 min,AMRAP,30 minutes,False,1,max,air squat,9,9,reps,0,0,lb
+104,Only 30 min,AMRAP,30 minutes,False,2,max,thruster,3,3,reps,110,75,lb
+104,Only 30 min,AMRAP,30 minutes,False,2,max,front squat,6,6,reps,110,75,lb
+104,Only 30 min,AMRAP,30 minutes,False,2,max,bar facing burpee,9,9,reps,0,0,lb
+104,Only 30 min,AMRAP,30 minutes,False,3,max,devil press,3,3,reps,2x50,2x35,lb
+104,Only 30 min,AMRAP,30 minutes,False,3,max,dumbbell front rack reverse lunge,6,6,reps,2x50,2x35,lb
+104,Only 30 min,AMRAP,30 minutes,False,3,max,box jump over,9,9,reps,0,0,lb
+104,Only 30 min,AMRAP,30 minutes,False,4,max,bar muscle-up,3,3,reps,0,0,lb
+104,Only 30 min,AMRAP,30 minutes,False,4,max,toes-to-bar,6,6,reps,0,0,lb
+104,Only 30 min,AMRAP,30 minutes,False,4,max,air squat,9,9,reps,0,0,lb
+104,Only 30 min,AMRAP,30 minutes,False,5,max,thruster,3,3,reps,110,75,lb
+104,Only 30 min,AMRAP,30 minutes,False,5,max,front squat,6,6,reps,110,75,lb
+104,Only 30 min,AMRAP,30 minutes,False,5,max,bar facing burpee,9,9,reps,0,0,lb
+104,Only 30 min,AMRAP,30 minutes,False,6,max,devil press,3,3,reps,2x50,2x35,lb
+104,Only 30 min,AMRAP,30 minutes,False,6,max,dumbbell front rack reverse lunge,6,6,reps,2x50,2x35,lb
+104,Only 30 min,AMRAP,30 minutes,False,6,max,box jump over,9,9,reps,0,0,lb
+112,Mary,AMRAP,20 minutes,False,1,max,handstand push-up,5,5,reps,0,0,lb
+112,Mary,AMRAP,20 minutes,False,1,max,pistol,10,10,reps,0,0,lb
+112,Mary,AMRAP,20 minutes,False,1,max,pull-up,15,15,reps,0,0,lb
+116,Charlotte AMRAP,AMRAP,32 minutes,True,1,1,row,8000,6000,meters,0,0,lb
+116,Charlotte AMRAP,AMRAP,32 minutes,True,2,max,push-up,44,44,reps,0,0,lb
+116,Charlotte AMRAP,AMRAP,32 minutes,True,2,max,wall ball,44,44,reps,20,14,lb
+116,Charlotte AMRAP,AMRAP,32 minutes,True,2,max,box jump,44,44,reps,0,0,lb
+116,Charlotte AMRAP,AMRAP,32 minutes,True,2,max,abmat sit-up,44,44,reps,0,0,lb
+127,Beverly Hills,AMRAP,25 minutes,False,1,5,wall ball shot,40,40,seconds,20,14,lb
+127,Beverly Hills,AMRAP,25 minutes,False,1,5,ski erg,max,max,calories,0,0,lb
+127,Beverly Hills,AMRAP,25 minutes,False,1,5,lunge,40,40,seconds,0,0,lb
+127,Beverly Hills,AMRAP,25 minutes,False,1,5,burpee,40,40,seconds,0,0,lb
+127,Beverly Hills,AMRAP,25 minutes,False,1,5,v-up,40,40,seconds,0,0,lb
+133,Lynne,AMRAP,None,False,1,5,bench press,max,max,reps,bodyweight,bodyweight,lb
+133,Lynne,AMRAP,None,False,1,5,pull-up,max,max,reps,0,0,lb
+145,Marine 16,AMRAP,16 minutes,False,1,max,sprint,20,20,meters,0,0,lb
+145,Marine 16,AMRAP,16 minutes,False,1,max,burpee,16,16,reps,0,0,lb
+145,Marine 16,AMRAP,16 minutes,False,2,max,sprint,20,20,meters,0,0,lb
+145,Marine 16,AMRAP,16 minutes,False,2,max,push-up,16,16,reps,0,0,lb
+145,Marine 16,AMRAP,16 minutes,False,3,max,sprint,20,20,meters,0,0,lb
+145,Marine 16,AMRAP,16 minutes,False,3,max,air squat,16,16,reps,0,0,lb
+145,Marine 16,AMRAP,16 minutes,False,4,max,sprint,20,20,meters,0,0,lb
+145,Marine 16,AMRAP,16 minutes,False,4,max,mountain climber,16,16,reps,0,0,lb
+145,Marine 16,AMRAP,16 minutes,False,5,max,sprint,20,20,meters,0,0,lb
+145,Marine 16,AMRAP,16 minutes,False,5,max,jumping jack,16,16,reps,0,0,lb
+145,Marine 16,AMRAP,16 minutes,False,6,max,sprint,20,20,meters,0,0,lb
+145,Marine 16,AMRAP,16 minutes,False,6,max,jumping lunge,16,16,reps,0,0,lb
+145,Marine 16,AMRAP,16 minutes,False,7,max,sprint,20,20,meters,0,0,lb
+145,Marine 16,AMRAP,16 minutes,False,7,max,high knee,16,16,reps,0,0,lb
+145,Marine 16,AMRAP,16 minutes,False,8,max,sprint,20,20,meters,0,0,lb
+145,Marine 16,AMRAP,16 minutes,False,8,max,tuck jump,16,16,reps,0,0,lb
+161,Maria,AMRAP,25 minutes,False,1,max,devil press,5,5,reps,2x22.5,2x15,kg
+161,Maria,AMRAP,25 minutes,False,1,max,double dumbbell front rack reverse lunge,20,20,reps,2x22.5,2x15,kg
+161,Maria,AMRAP,25 minutes,False,1,max,row,19,19,calories,0,0,kg
+168,Sixy,AMRAP,20 minutes,False,1,max,dumbbell alternating arm snatch,6,6,reps,x,x,lb
+168,Sixy,AMRAP,20 minutes,False,1,max,burpee,6,6,reps,0,0,lb
+168,Sixy,AMRAP,20 minutes,False,1,max,kettlebell russian swing,6,6,reps,x,x,lb
+168,Sixy,AMRAP,20 minutes,False,1,max,lunge,6,6,reps,0,0,lb
+168,Sixy,AMRAP,20 minutes,False,1,max,hand-release push-up,6,6,reps,0,0,lb
+168,Sixy,AMRAP,20 minutes,False,1,max,row,6*round_number,6*round_number,calories,0,0,lb
+184,Infamy,AMRAP,24:03 minutes,True,1,1,row,1941,1941,meters,0,0,lb
+184,Infamy,AMRAP,24:03 minutes,True,2,max,front squat,12,12,reps,165,115,lb
+184,Infamy,AMRAP,24:03 minutes,True,2,max,wall walk,7,7,reps,0,0,lb
+184,Infamy,AMRAP,24:03 minutes,True,2,max,rope climb,2x15,2x15,feet,0,0,lb
+206,Jack,AMRAP,20 minutes,False,1,max,push press,10,10,reps,115,85,lb
+206,Jack,AMRAP,20 minutes,False,1,max,kettlebell swing,10,10,reps,1.5,1,pd
+206,Jack,AMRAP,20 minutes,False,1,max,box jump,10,10,reps,0,0,lb
+213,BSE: Cupid's Arrow,AMRAP,14 minutes,False,1,max,thruster,14,14,reps,95,65,lb
+213,BSE: Cupid's Arrow,AMRAP,14 minutes,False,1,max,pull-up,28,28,reps,0,0,lb
+213,BSE: Cupid's Arrow,AMRAP,14 minutes,False,1,max,squat clean,14,14,reps,115,75,lb
+213,BSE: Cupid's Arrow,AMRAP,14 minutes,False,1,max,toes-to-bar,28,28,reps,0,0,lb
+213,BSE: Cupid's Arrow,AMRAP,14 minutes,False,1,max,power clean,14,14,reps,135,95,lb
+213,BSE: Cupid's Arrow,AMRAP,14 minutes,False,1,max,push-up,28,28,reps,0,0,lb
+218,The World Wars,AMRAP,34 minutes,True,1,max,thruster,11,11,reps,115,75,lb
+218,The World Wars,AMRAP,34 minutes,True,1,max,synchronized toes-to-bar,11,11,reps,0,0,lb
+218,The World Wars,AMRAP,34 minutes,True,2,max,cluster,39,39,reps,155,105,lb
+218,The World Wars,AMRAP,34 minutes,True,2,max,synchronized burpee pull-up,45,45,reps,0,0,lb
+242,Georgie,AMRAP,21 minutes,False,1,1,sit-up,65,65,reps,0,0,lb
+242,Georgie,AMRAP,21 minutes,False,2,max,burpee,7,7,reps,0,0,lb
+242,Georgie,AMRAP,21 minutes,False,2,max,push-up,11,11,reps,0,0,lb
+242,Georgie,AMRAP,21 minutes,False,2,max,kettlebell swing,22,22,reps,54,35,lb
+276,Ladder Up,AMRAP,7 minutes,False,1,max,pull-up,round_number,round_number,reps,0,0,lb
+276,Ladder Up,AMRAP,7 minutes,False,1,max,push press,2*round_number,2*round_number,reps,75,55,lb
+281,Ruck at Home WOD #3,AMRAP,14 minutes,False,1,5,run,20,20,seconds,0,0,lb
+281,Ruck at Home WOD #3,AMRAP,14 minutes,False,1,5,recovery jog,40,40,seconds,0,0,lb
+281,Ruck at Home WOD #3,AMRAP,14 minutes,False,2,max,rucksack ground-to-overheads,10,10,reps,30,20,lb
+281,Ruck at Home WOD #3,AMRAP,14 minutes,False,2,max,rucksack strict presses,10,10,reps,30,20,lb
+281,Ruck at Home WOD #3,AMRAP,14 minutes,False,2,max,run,100,100,meters,0,0,lb
+287,Optimus Prime,AMRAP,7 minutes,False,1,7,deadlifts,5,5,reps,225,155,lb
+287,Optimus Prime,AMRAP,7 minutes,False,1,7,wall ball shot,max,max,reps,20,14,lb
+302,BSE WOD 7/17/23,AMRAP,10 minutes,False,1,max,front squat,5*round_number,5*round_number,reps,x,x,lb
+302,BSE WOD 7/17/23,AMRAP,10 minutes,False,1,max,pull-up,5*round_number,5*round_number,reps,0,0,lb
+360,Hard Cindy,AMRAP,20 minutes,False,1,max,weighted pull-up,5,5,reps,35,25,lb
+360,Hard Cindy,AMRAP,20 minutes,False,1,max,decline push-up,10,10,reps,0,0,lb
+360,Hard Cindy,AMRAP,20 minutes,False,1,max,plate squat,15,15,reps,45,35,lb
+453,The 13 Fallen Heroes,AMRAP,2021 seconds,True,1,max,assault bike,31,31,calories,0,0,kg
+453,The 13 Fallen Heroes,AMRAP,2021 seconds,True,1,max,air squat,25,25,reps,0,0,kg
+453,The 13 Fallen Heroes,AMRAP,2021 seconds,True,1,max,burpee,23,23,reps,0,0,kg
+453,The 13 Fallen Heroes,AMRAP,2021 seconds,True,1,max,ghd sit-up,23,23,reps,0,0,kg
+453,The 13 Fallen Heroes,AMRAP,2021 seconds,True,1,max,box jump,23,23,reps,0,0,kg
+453,The 13 Fallen Heroes,AMRAP,2021 seconds,True,1,max,assault bike,22,22,calories,0,0,kg
+453,The 13 Fallen Heroes,AMRAP,2021 seconds,True,1,max,reverse lunge,22,22,reps,0,0,kg
+453,The 13 Fallen Heroes,AMRAP,2021 seconds,True,1,max,american kettlebell swing,22,22,reps,24,16,kg
+453,The 13 Fallen Heroes,AMRAP,2021 seconds,True,1,max,assault bike,20,20,calories,0,0,kg
+453,The 13 Fallen Heroes,AMRAP,2021 seconds,True,1,max,air squat,20,20,reps,0,0,kg
+453,The 13 Fallen Heroes,AMRAP,2021 seconds,True,1,max,burpee,20,20,reps,0,0,kg
+453,The 13 Fallen Heroes,AMRAP,2021 seconds,True,1,max,ghd sit-up,20,20,reps,0,0,kg
+453,The 13 Fallen Heroes,AMRAP,2021 seconds,True,1,max,box jump,20,20,reps,0,0,kg
+453,The 13 Fallen Heroes,AMRAP,2021 seconds,True,1,max,synchronized push-up,13,13,reps,0,0,kg
+471,Worm,AMRAP,15 minutes,True,1,max,run,10,10,meters,0,0,lb
+471,Worm,AMRAP,15 minutes,True,1,max,worm ground-to-overhead,6,6,reps,x,x,lb
+471,Worm,AMRAP,15 minutes,True,1,max,run,10,10,meters,0,0,lb
+471,Worm,AMRAP,15 minutes,True,1,max,pull-up,6,6,reps,0,0,lb
+471,Worm,AMRAP,15 minutes,True,1,max,run,10,10,meters,0,0,lb
+471,Worm,AMRAP,15 minutes,True,1,max,burpee over worm,6,6,reps,0,0,lb
+471,Worm,AMRAP,15 minutes,True,1,max,run,10,10,meters,0,0,lb
+471,Worm,AMRAP,15 minutes,True,1,max,pistol squat,6,6,reps,0,0,lb
+489,Melt Programming Metcon 02/27/2024,AMRAP,20 minutes,False,1,max,hang squat clean,5,5,reps,155,105,lb
+489,Melt Programming Metcon 02/27/2024,AMRAP,20 minutes,False,1,max,burpee box jump over,10,10,reps,0,0,lb
+489,Melt Programming Metcon 02/27/2024,AMRAP,20 minutes,False,1,max,pull-up,5,5,reps,0,0,lb
+489,Melt Programming Metcon 02/27/2024,AMRAP,20 minutes,False,1,max,air bike,10,7,calories,0,0,lb
+489,Melt Programming Metcon 02/27/2024,AMRAP,20 minutes,False,1,max,deadlift,5,5,reps,155,105,lb
+492,"Heartbreaker, Dream Maker",AMRAP,10 minutes,True,1,max,wall ball shot (partner 1),2*round_number,2*round_number,reps,20,14,lb
+492,"Heartbreaker, Dream Maker",AMRAP,10 minutes,True,1,max,synchronized burpee,2*round_number,2*round_number,reps,0,0,lb
+492,"Heartbreaker, Dream Maker",AMRAP,10 minutes,True,1,max,wall ball shot (partner 2),2*round_number,2*round_number,reps,20,14,lb
+492,"Heartbreaker, Dream Maker",AMRAP,10 minutes,True,1,max,synchronized burpee,2*round_number,2*round_number,reps,0,0,lb
+505,Friday Fun,AMRAP,21 minutes,False,1,max,gorilla jump squat,20,20,reps,0,0,kg
+505,Friday Fun,AMRAP,21 minutes,False,1,max,alternating single arm dumbbell clean,40,40,reps,15,10,kg
+505,Friday Fun,AMRAP,21 minutes,False,1,max,gorilla jump squats,20,20,reps,0,0,kg
+505,Friday Fun,AMRAP,21 minutes,False,1,max,single arm dumbbell shoulder-to-overhead,40,40,reps,15,10,kg
+505,Friday Fun,AMRAP,21 minutes,False,1,max,gorilla jump squats,20,20,reps,0,0,kg
+505,Friday Fun,AMRAP,21 minutes,False,1,max,alternating single arm dumbbell hang snatches,40,40,reps,15,10,kg
+527,Holly,AMRAP,20 minutes,False,1,max,row,5-10-15-20-25,5-10-15-20-25,calories,0,0,lb
+527,Holly,AMRAP,20 minutes,False,1,max,wall ball shots,10-20-30-40-50,10-20-30-40-50,reps,20,14,lb
+547,Threshold,AMRAP,60 minutes,False,1,6,bike,15,10,calories,0,0,lb
+547,Threshold,AMRAP,60 minutes,False,1,6,hang power clean,max,max,reps,155,105,lb
+563,Whiting,AMRAP,19 minutes,False,1,1,run,1,1,mile,0,0,lb
+563,Whiting,AMRAP,19 minutes,False,2,5,air squat,27,27,reps,0,0,lb
+563,Whiting,AMRAP,19 minutes,False,2,5,push-up,18,18,reps,0,0,lb
+565,Bootcamp,AMRAP,28 minutes,False,1,max,run,204,204,meters,0,0,lb
+565,Bootcamp,AMRAP,28 minutes,False,1,max,box jump,12,12,reps,0,0,lb
+565,Bootcamp,AMRAP,28 minutes,False,1,max,power snatch,3,3,reps,135,95,lb
+565,Bootcamp,AMRAP,28 minutes,False,1,max,burpee,20,20,reps,0,0,lb
+565,Bootcamp,AMRAP,28 minutes,False,2,1,double-under,146,146,reps,0,0,lb
+587,Memory Lane,AMRAP,42 minutes,False,1,max,wall ball,12,12,reps,9,6,kg
+587,Memory Lane,AMRAP,42 minutes,False,1,max,row,12,12,calories,0,0,kg
+587,Memory Lane,AMRAP,42 minutes,False,2,max,ground-to-overhead,6,6,reps,43,30,kg
+587,Memory Lane,AMRAP,42 minutes,False,2,max,bar facing burpee,8,8,reps,0,0,kg
+587,Memory Lane,AMRAP,42 minutes,False,3,max,wall walk,round_number,round_number,reps,0,0,kg
+587,Memory Lane,AMRAP,42 minutes,False,3,max,double-under,10*round_number,10*round_number,reps,0,0,kg
+587,Memory Lane,AMRAP,42 minutes,False,4,max,alternating dumbbell snatch,12,12,reps,22.5,15,kg
+587,Memory Lane,AMRAP,42 minutes,False,4,max,box jump over,15,15,reps,0,0,kg
+587,Memory Lane,AMRAP,42 minutes,False,5,max,toes-to-bar/hanging leg raise,30,30,reps,0,0,kg
+587,Memory Lane,AMRAP,42 minutes,False,5,max,clean,20,20,reps,61,43,kg
+587,Memory Lane,AMRAP,42 minutes,False,5,max,ring muscle-up/bar muscle-up / burpee pull-up,10,10,reps,0,0,kg
+641,Poke the Bear,AMRAP,20 minutes,False,1,1,farmer's carry,100,100,meters,85,55,lb
+641,Poke the Bear,AMRAP,20 minutes,False,2,max,bear complex,5,5,rounds,135,65,lb
+641,Poke the Bear,AMRAP,20 minutes,False,2,max,burpee over bar,10,10,reps,0,0,lb
+641,Poke the Bear,AMRAP,20 minutes,False,2,max,assault air bike,15,15,calories,0,0,lb
+641,Poke the Bear,AMRAP,20 minutes,False,3,1,farmer's carry,100,100,meters,85,55,lb
+697,Sadie Jane,AMRAP,23 minutes,False,1,max,shuttle run,8,8,reps,0,0,lb
+697,Sadie Jane,AMRAP,23 minutes,False,1,max,bar facing burpee,9,9,reps,0,0,lb
+697,Sadie Jane,AMRAP,23 minutes,False,1,max,power clean,3,3,reps,185,125,lb
+723,Movement Monday WOD 25,AMRAP,20 minutes,False,1,5,ball slam,1,1,minutes,30,20,lb
+723,Movement Monday WOD 25,AMRAP,20 minutes,False,1,5,shoulder tap,1,1,minutes,0,0,lb
+723,Movement Monday WOD 25,AMRAP,20 minutes,False,1,5,medicine ball sit-up,1,1,minutes,20,14,lb
+723,Movement Monday WOD 25,AMRAP,20 minutes,False,1,5,downward dog foot tap,1,1,minutes,0,0,lb
+740,Grinder,AMRAP,40 minutes,False,1,3,assault bike,30,20,calories,0,0,lb
+740,Grinder,AMRAP,40 minutes,False,1,3,wall ball shot,20,20,reps,20,14,lb
+740,Grinder,AMRAP,40 minutes,False,1,3,burpee,10,10,reps,0,0,lb
+740,Grinder,AMRAP,40 minutes,False,2,3,row,30,20,calories,0,0,lb
+740,Grinder,AMRAP,40 minutes,False,2,3,lateral box step over,40,40,reps,0,0,lb
+740,Grinder,AMRAP,40 minutes,False,2,3,farmers carry,100,100,meters,70,55,lb
+740,Grinder,AMRAP,40 minutes,False,3,3,double-under,50,50,reps,0,0,lb
+740,Grinder,AMRAP,40 minutes,False,3,3,wall sit,1,1,minutes,0,0,lb
+740,Grinder,AMRAP,40 minutes,False,3,3,mountain climber,50,50,reps,0,0,lb
+1315,Valentine's day,AMRAP,15 minutes,True,1,x,hand-release push-up,max,max,reps,0,0,kg
+1315,Valentine's day,AMRAP,15 minutes,True,1,x,kettlebell sumo deadlift high-pull,max,max,reps,24,18,kg
+1315,Valentine's day,AMRAP,15 minutes,True,2,1,synchronized air squat,max,max,reps,0,0,kg
+1315,Valentine's day,AMRAP,15 minutes,True,3,1,row (parter A),max,max,calories,0,0,kg
+1315,Valentine's day,AMRAP,15 minutes,True,3,1,run (partner B),400,400,meters,0,0,kg
+1315,Valentine's day,AMRAP,15 minutes,True,4,1,row (parter B),max,max,calories,0,0,kg
+1315,Valentine's day,AMRAP,15 minutes,True,4,1,run (partner A),400,400,meters,0,0,kg
+1315,Valentine's day,AMRAP,15 minutes,True,5,1,pull-up,max,max,reps,0,0,kg
+518,Hoppy,AMRAP,17 minutes,False,1,max,lateral burpee over bar,21,21,reps,0,0,kg
+518,Hoppy,AMRAP,17 minutes,False,1,max,box jump,16,16,reps,0,0,kg
+518,Hoppy,AMRAP,17 minutes,False,1,max,front rack forward lunge,8,8,reps,60,40,kg
+518,Hoppy,AMRAP,17 minutes,False,1,max,ground-to-overhead,3,3,reps,60,40,kg
+402,Red horse,AMRAP,10 minutes 17 seconds,False,1,max,thruster,9,9,reps,95,65,lb
+402,Red horse,AMRAP,10 minutes 17 seconds,False,1,max,burpee,22,22,reps,0,0,lb
+402,Red horse,AMRAP,10 minutes 17 seconds,False,1,max,kettlebell swing,13,13,reps,53,35,lb
+402,Red horse,AMRAP,10 minutes 17 seconds,False,1,max,row,500,500,meters,0,0,lb
+834,Dallas 5,AMRAP,29 minutes,False,1,1,burpee,max,max,reps,0,0,lb
+834,Dallas 5,AMRAP,29 minutes,False,2,max,deadlift,7,7,reps,155,105,lb
+834,Dallas 5,AMRAP,29 minutes,False,2,max,box jump,7,7,reps,0,0,lb
+834,Dallas 5,AMRAP,29 minutes,False,3,1,turkish get-up,max,max,reps,40,30,lb
+834,Dallas 5,AMRAP,29 minutes,False,4,max,snatch,7,7,reps,75,55,lb
+834,Dallas 5,AMRAP,29 minutes,False,4,max,push-up,7,7,reps,0,0,lb
+834,Dallas 5,AMRAP,29 minutes,False,5,1,row,max,max,calories,0,0,lb
+259,Fly high 22,AMRAP,13 minutes,True,1,max,row,22,22,calories,0,0,lb
+259,Fly high 22,AMRAP,13 minutes,True,1,max,power clean,22,22,reps,95,65,lb
+259,Fly high 22,AMRAP,13 minutes,True,1,max,wall ball shot,22,22,reps,20,14,lb
+259,Fly high 22,AMRAP,13 minutes,True,1,max,toes-to-bar,0,0,reps,0,0,lb
+357,Selim,AMRAP,17 minutes,False,1,max,sit-up,24,24,reps,0,0,lb
+357,Selim,AMRAP,17 minutes,False,1,max,burpee,8,8,reps,0,0,lb
+357,Selim,AMRAP,17 minutes,False,1,max,air squat,27,27,reps,0,0,lb
+357,Selim,AMRAP,17 minutes,False,1,max,push-up,4,4,reps,0,0,lb
+1079,Code 2 off duty,AMRAP,40 minutes,False,1,max,deadlift,4,4,reps,140,95,kg
+1079,Code 2 off duty,AMRAP,40 minutes,False,1,max,burpee over bar,8,8,reps,0,0,kg
+1079,Code 2 off duty,AMRAP,40 minutes,False,1,max,handstand push-up,16,16,reps,0,0,kg
+1079,Code 2 off duty,AMRAP,40 minutes,False,2,max,front squat,3,3,reps,100,70,kg
+1079,Code 2 off duty,AMRAP,40 minutes,False,2,max,push-up,6,6,reps,0,0,kg
+1079,Code 2 off duty,AMRAP,40 minutes,False,2,max,wall ball shot,9,9,reps,20,14,lb
+1079,Code 2 off duty,AMRAP,40 minutes,False,3,max,air squat,9,9,reps,0,0,kg
+1079,Code 2 off duty,AMRAP,40 minutes,False,3,max,power clean,6,6,reps,60,40,kg
+1079,Code 2 off duty,AMRAP,40 minutes,False,3,max,shoulder-to-overhead,3,3,reps,60,40,kg
+1079,Code 2 off duty,AMRAP,40 minutes,False,4,max,thruster,15,15,reps,40,30,kg
+1079,Code 2 off duty,AMRAP,40 minutes,False,4,max,pull-up,15,15,reps,0,0,kg
+1082,Cindy Bro Style,AMRAP,15 minutes,False,1,max,pendlay row,5,5,reps,95,65,lb
+1082,Cindy Bro Style,AMRAP,15 minutes,False,1,max,strict curl,10,10,reps,65,45,lb
+1082,Cindy Bro Style,AMRAP,15 minutes,False,1,max,push-up,15,15,reps,0,0,lb
+223,Baz,AMRAP,30 minutes,False,1,max,double-under,30,30,reps,0,0,lb
+223,Baz,AMRAP,30 minutes,False,1,max,squat clean,8,8,reps,155,110,lb
+223,Baz,AMRAP,30 minutes,False,1,max,hand-release push-up,11,11,reps,0,0,lb
+198,Basic B*tch Booty Blaster,AMRAP,15 minutes,False,1,max,frog pump,20,20,reps,0,0,lb
+198,Basic B*tch Booty Blaster,AMRAP,15 minutes,False,1,max,single leg glute bridge,20,20,reps,0,0,lb
+198,Basic B*tch Booty Blaster,AMRAP,15 minutes,False,1,max,air squat,20,20,reps,0,0,lb
+198,Basic B*tch Booty Blaster,AMRAP,15 minutes,False,1,max,lunge,20,20,reps,0,0,lb
+1050,Mr. & Mrs. Claus,AMRAP,12 minutes,True,1,max,bike,6,6,calories,0,0,lb
+1050,Mr. & Mrs. Claus,AMRAP,12 minutes,True,1,max,row,120,120,meters,0,0,lb
+650,Sangre 1.4,AMRAP,36 minutes,False,1,1,burpee,max,max,reps,0,0,kg
+650,Sangre 1.4,AMRAP,36 minutes,False,2,1,alternating kneeling press,max,max,reps,2x16,2x12,kg
+650,Sangre 1.4,AMRAP,36 minutes,False,3,max,gorilla clean,4,4,reps,2x16,2x12,kg
+650,Sangre 1.4,AMRAP,36 minutes,False,3,max,front squat,4,4,reps,2x16,2x12,kg
+650,Sangre 1.4,AMRAP,36 minutes,False,3,max,clean-and-jerk,4,4,reps,2x16,2x12,kg
+650,Sangre 1.4,AMRAP,36 minutes,False,4,1,burpee,max,max,reps,0,0,kg
+650,Sangre 1.4,AMRAP,36 minutes,False,5,N/A,push-up,10,10,reps,0,0,kg
+647,Coach Ivan 14/03/24,AMRAP,20 minutes,False,1,max,box jump,30,30,reps,0,0,kg
+647,Coach Ivan 14/03/24,AMRAP,20 minutes,False,1,max,push press,20,20,reps,50,35,kg
+647,Coach Ivan 14/03/24,AMRAP,20 minutes,False,1,max,pull-up,30,30,reps,0,0,kg
+681,Cash,AMRAP,20 minutes,True,1,max,ski erg,20,20,calories,0,0,lb
+681,Cash,AMRAP,20 minutes,True,1,max,sandbag lunge,20,20,reps,0,0,lb
+681,Cash,AMRAP,20 minutes,True,1,max,burpee broad jump,20,20,reps,0,0,lb
+356,The Triplet,AMRAP,10 minutes,False,1,max,squat clean,6,6,reps,55,30,kg
+356,The Triplet,AMRAP,10 minutes,False,1,max,pull-ups,12,12,reps,0,0,kg
+356,The Triplet,AMRAP,10 minutes,False,1,max,double-under,24,24,reps,0,0,kg
+860,Moves like Jagger,AMRAP,10 minutes,True,1,1,goblet lunge,50,50,reps,53,35,lb
+860,Moves like Jagger,AMRAP,10 minutes,True,2,max,hand-release deadlift,10,10,reps,225,155,lb
+860,Moves like Jagger,AMRAP,10 minutes,True,2,max,box jump,10,10,reps,0,0,lb
+860,Moves like Jagger,AMRAP,10 minutes,True,2,max,kettlebell hold in bottom of squat,N/A,N/A,seconds,53,35,lb
+691,Havana,AMRAP,25 minutes,False,1,max,double-under,150,150,reps,0,0,lb
+691,Havana,AMRAP,25 minutes,False,1,max,push-up,50,50,reps,0,0,lb
+691,Havana,AMRAP,25 minutes,False,1,max,power clean,15,15,reps,185,125,lb
+620,Double snatcher,AMRAP,20 minutes,False,1,max,calorie row,2*round_number,2*round_number,reps,0,0,lb
+620,Double snatcher,AMRAP,20 minutes,False,1,max,dumbbell right arm snatch,2*round_number,2*round_number,reps,24,16,kg
+620,Double snatcher,AMRAP,20 minutes,False,1,max,dumbbell left arm snatch,2*round_number,2*round_number,reps,16,24,kg
+620,Double snatcher,AMRAP,20 minutes,False,1,max,burpee,2*round_number,2*round_number,reps,0,0,lb
+1318,Viola,AMRAP,25 minutes,False,1,max,thruster,3*round_number,3*round_number,reps,95,65,lb
+1318,Viola,AMRAP,25 minutes,False,1,max,pull-up,3*round_number,3*round_number,reps,0,0,lb
+1318,Viola,AMRAP,25 minutes,False,1,max,burpee over bar,3*round_number,3*round_number,reps,0,0,lb
+1153,Bell Bastard,AMRAP,42 minutes,False,1,max,right arm kettlebell high swing,3,3,reps,16,12,kg
+1153,Bell Bastard,AMRAP,42 minutes,False,1,max,squat front raise,3,3,reps,16,12,kg
+1153,Bell Bastard,AMRAP,42 minutes,False,1,max,left arm kettlebell high swing,3,3,reps,16,12,kg
+1153,Bell Bastard,AMRAP,42 minutes,False,2,max,double kettlebell hang clean,1-2-3-4,1-2-3-4,reps,2x16,2x12,kg
+1153,Bell Bastard,AMRAP,42 minutes,False,2,max,front squat,1-2-3-4,1-2-3-4,reps,x,x,kg
+1153,Bell Bastard,AMRAP,42 minutes,False,2,max,full snatch,1-2-3-4,1-2-3-4,reps,x,x,kg
+1153,Bell Bastard,AMRAP,42 minutes,False,3,1,push-up,max,max,reps,0,0,kg
+430,HSE,AMRAP,17 minutes,False,1,max,air squat,20,20,reps,0,0,lb
+430,HSE,AMRAP,17 minutes,False,1,max,burpee,19,19,reps,0,0,lb
+430,HSE,AMRAP,17 minutes,False,2,max,sit-up,24,24,reps,0,0,lb
+430,HSE,AMRAP,17 minutes,False,2,max,push-up,7,7,reps,0,0,lb
+729,Four leaf clover,AMRAP,28 minutes,False,1,3,burpee box jump,2,2,minutes,24,20,lb
+729,Four leaf clover,AMRAP,28 minutes,False,1,3,thruster,2,2,minutes,65,45,lb
+729,Four leaf clover,AMRAP,28 minutes,False,1,3,sit-up,2,2,minutes,0,0,lb
+729,Four leaf clover,AMRAP,28 minutes,False,1,3,kettlebell swing,2,2,minutes,35,26,lb

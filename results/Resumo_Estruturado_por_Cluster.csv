@@ -1,0 +1,89 @@
+Variável,Categoria,Média ± DP / IQR,Mediana / IQR,Cluster pertencente
+Repetições,,"13,03 ± 5,14","15,0 [8,5–15,0]",Cluster 1
+Peso homem,,"115,32 ± 28,92","95,0 [95,0–135,0]",Cluster 1
+Peso mulher,,"77,10 ± 16,82","65,0 [65,0–85,0]",Cluster 1
+Tempo em minutos,,"19,19 ± 5,88","20,0 [15,0–22,0]",Cluster 1
+Tipo de workout,FOR TIME AND FOR LOAD,,,Cluster 1
+Modalidade,Weightlifting,,,Cluster 1
+Pontuação,Time:Reps,,,Cluster 1
+Ano,2020,,,Cluster 1
+Ano,2022,,,Cluster 1
+Ano,2023,,,Cluster 1
+Movimento,ground to overhead,,,Cluster 1
+Movimento,front squat,,,Cluster 1
+Movimento,clean and jerk,,,Cluster 1
+Repetições,,"25,44 ± 39,91","15,0 [6,0–30,0]",Cluster 2
+Peso homem,,"4,07 ± 13,33","0,0 [0,0–0,0]",Cluster 2
+Peso mulher,,"2,85 ± 9,33","0,0 [0,0–0,0]",Cluster 2
+Tempo em minutos,,"16,37 ± 5,23","15,0 [14,0–20,0]",Cluster 2
+Tipo de workout,FOR TIME,,,Cluster 2
+Tipo de workout,AMRAP AND FOR LOAD,,,Cluster 2
+Modalidade,Metabolic Conditioning,,,Cluster 2
+Pontuação,Time:Reps,,,Cluster 2
+Pontuação,Time,,,Cluster 2
+Pontuação,Weight,,,Cluster 2
+Ano,2021,,,Cluster 2
+Ano,2023,,,Cluster 2
+Ano,2024,,,Cluster 2
+Movimento,snatch,,,Cluster 2
+Movimento,power snatch,,,Cluster 2
+Movimento,dumbbell snatch,,,Cluster 2
+Repetições,,"41,41 ± 130,29","15,0 [10,0–30,0]",Cluster 3
+Peso homem,,"7,51 ± 16,39","0,0 [0,0–0,0]",Cluster 3
+Peso mulher,,"6,29 ± 14,34","0,0 [0,0–0,0]",Cluster 3
+Tempo em minutos,,"10,05 ± 4,78","9,0 [7,0–14,0]",Cluster 3
+Tipo de workout,AMRAP,,,Cluster 3
+Pontuação,Reps,,,Cluster 3
+Pontuação,Time,,,Cluster 3
+Modalidade,Gymnastics,,,Cluster 3
+Ano,2011,,,Cluster 3
+Ano,2012,,,Cluster 3
+Ano,2013,,,Cluster 3
+Ano,2014,,,Cluster 3
+Ano,2015,,,Cluster 3
+Movimento,box jump,,,Cluster 3
+Movimento,burpee,,,Cluster 3
+Movimento,muscle up,,,Cluster 3
+Repetições,,"32,53 ± 33,14","21,0 [12,0–50,0]",Cluster 4
+Peso homem,,"6,06 ± 18,38","0,0 [0,0–0,0]",Cluster 4
+Peso mulher,,"4,21 ± 12,72","0,0 [0,0–0,0]",Cluster 4
+Tempo em minutos,,"14,88 ± 5,45","14,0 [9,0–20,0]",Cluster 4
+Modalidade,Gymnastics,,,Cluster 4
+Pontuação,Reps:Time,,,Cluster 4
+Pontuação,Time:Reps,,,Cluster 4
+Ano,2016,,,Cluster 4
+Ano,2017,,,Cluster 4
+Ano,2018,,,Cluster 4
+Ano,2019,,,Cluster 4
+Movimento,handstand walk,,,Cluster 4
+Movimento,dumbbell overhead lunge,,,Cluster 4
+Movimento,toe to bar,,,Cluster 4
+Repetições,,"9,86 ± 10,01","8,0 [4,0–10,0]",Cluster 5
+Peso homem,,"242,21 ± 43,72","225,0 [225,0–255,0]",Cluster 5
+Peso mulher,,"164,30 ± 23,54","155,0 [155,0–175,0]",Cluster 5
+Tempo em minutos,,"13,77 ± 6,13","10,0 [10,0–20,0]",Cluster 5
+Modalidade,Weightlifting,,,Cluster 5
+Modalidade,Metabolic Conditioning,,,Cluster 5
+Tipo de workout,AMRAP,,,Cluster 5
+Pontuação,Time,,,Cluster 5
+Ano,2022,,,Cluster 5
+Ano,2023,,,Cluster 5
+Movimento,deadlift,,,Cluster 5
+Movimento,thruster,,,Cluster 5
+Movimento,wall ball,,,Cluster 5
+Repetições,,"84,43 ± 256,87","12,0 [9,0–21,0]",Cluster 6
+Peso homem,,"134,29 ± 48,90","135,0 [95,0–180,0]",Cluster 6
+Peso mulher,,"103,57 ± 34,17","100,0 [75,0–125,0]",Cluster 6
+Tempo em minutos,,"8,17 ± 4,32","8,0 [7,0–9,5]",Cluster 6
+Modalidade,Weightlifting,,,Cluster 6
+Modalidade,Metabolic Conditioning,,,Cluster 6
+Tipo de workout,AMRAP,,,Cluster 6
+Tipo de workout,FOR TIME,,,Cluster 6
+Pontuação,Reps,,,Cluster 6
+Pontuação,Time,,,Cluster 6
+Ano,2011,,,Cluster 6
+Ano,2012,,,Cluster 6
+Ano,2013,,,Cluster 6
+Movimento,Jerk,,,Cluster 6
+Movimento,power clean,,,Cluster 6
+Movimento,shoulder to overhead,,,Cluster 6

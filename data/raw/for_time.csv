@@ -1,0 +1,391 @@
+id,workout_name,workout_type,time_cap,partner_workout,cycle_number,number_of_rounds,movement,count_male,count_female,unit,weight_male,weight_female,weight_unit
+0,Open 24.1,For time,15 minutes,False,1,3,dumbbell snatch (arm 1),21-15-9,21-15-9,reps,50,35,lb
+0,Open 24.1,For time,15 minutes,False,1,3,lateral burpee over dumbbell,21-15-9,21-15-9,reps,0,0,lb
+0,Open 24.1,For time,15 minutes,False,1,3,dumbbell snatch (arm 2),21-15-9,21-15-9,reps,50,35,lb
+0,Open 24.1,For time,15 minutes,False,1,3,lateral burpee over dumbbell,21-15-9,21-15-9,reps,0,0,lb
+2,Open 24.3,For time,15 minutes,False,1,5,thruster,10,10,reps,95,65,lb
+2,Open 24.3,For time,15 minutes,False,1,5,chest-to-bar pull-up,10,10,reps,0,0,lb
+2,Open 24.3,For time,15 minutes,False,2,5,thruster,7,7,reps,135,95,lb
+2,Open 24.3,For time,15 minutes,False,2,5,bar muscle-up,7,7,reps,0,0,lb
+4,Fran,For time,None,False,1,3,thruster,21-15-9,21-15-9,reps,95,65,lb
+4,Fran,For time,None,False,1,3,pull-up,21-15-9,21-15-9,reps,0,0,lb
+5,DT,For time,None,False,1,5,deadlift,12,12,reps,155,105,lb
+5,DT,For time,None,False,1,5,hang power clean,9,9,reps,155,105,lb
+5,DT,For time,None,False,1,5,push jerk,6,6,reps,155,105,lb
+7,Murph,For time,None,False,1,1,run,1,1,mile,0,0,lb
+7,Murph,For time,None,False,1,1,pull-up,100,100,reps,0,0,lb
+7,Murph,For time,None,False,1,1,push-up,200,200,reps,0,0,lb
+7,Murph,For time,None,False,1,1,air squat,300,300,reps,0,0,lb
+7,Murph,For time,None,False,1,1,run,1,1,mile,0,0,lb
+9,Open 22.3,For time,12 minutes,False,1,1,pull-up,21,21,reps,0,0,lb
+9,Open 22.3,For time,12 minutes,False,1,1,double-under,42,42,reps,0,0,lb
+9,Open 22.3,For time,12 minutes,False,1,1,thruster,21,21,reps,95,65,lb
+9,Open 22.3,For time,12 minutes,False,1,1,chest-to-bar pull-up,18,18,reps,0,0,lb
+9,Open 22.3,For time,12 minutes,False,1,1,double-under,36,36,reps,0,0,lb
+9,Open 22.3,For time,12 minutes,False,1,1,thruster,18,18,reps,115,75,lb
+9,Open 22.3,For time,12 minutes,False,1,1,bar muscle-up,15,15,reps,0,0,lb
+9,Open 22.3,For time,12 minutes,False,1,1,double-under,30,30,reps,0,0,lb
+9,Open 22.3,For time,12 minutes,False,1,1,thruster,15,15,reps,135,85,lb
+10,Nasty Girls,For time,None,False,1,3,air squat,50,50,reps,0,0,lb
+10,Nasty Girls,For time,None,False,1,3,muscle-up,7,7,reps,0,0,lb
+10,Nasty Girls,For time,None,False,1,3,hang power clean,10,10,reps,135,95,lb
+11,Grace,For time,None,False,1,1,clean-and-jerk,30,30,reps,135,95,lb
+12,Alice,For Time,None,True,1,4,run,300,300,meters,0,0,kg
+12,Alice,For Time,None,True,1,4,power clean,30,30,reps,30,30,kg
+12,Alice,For Time,None,True,1,4,burpee,30,30,reps,0,0,kg
+12,Alice,For Time,None,True,1,4,air bike,30,30,calories,0,0,kg
+12,Alice,For Time,None,True,1,4,air squat,30,30,reps,0,0,kg
+12,Alice,For Time,None,True,1,4,alternating lunge,30,30,reps,0,0,kg
+12,Alice,For Time,None,True,1,4,air bike,30,30,calories,0,0,kg
+12,Alice,For Time,None,True,1,4,deadlift,30,30,reps,30,30,kg
+12,Alice,For Time,None,True,1,4,ball slam,30,30,reps,9,6,kg
+12,Alice,For Time,None,True,1,4,air bike,30,30,calories,0,0,kg
+12,Alice,For Time,None,True,2,1,abmat sit-up,300,300,reps,0,0,kg
+13,Open 14.5,For time,None,False,1,7,thruster,21-18-15-12-9-6-3,21-18-15-12-9-6-3,reps,95,65,lb
+13,Open 14.5,For time,None,False,1,7,bar facing burpee,21-18-15-12-9-6-3,21-18-15-12-9-6-3,reps,0,0,lb
+14,Open 22.2,For Time,10 minutes,False,1,10,deadlift,1-2-3-4-5-6-7-8-9-10-9-8-7-6-5-4-3-2-1,1-2-3-4-5-6-7-8-9-10-9-8-7-6-5-4-3-2-1,reps,225,155,lb
+14,Open 22.2,For Time,10 minutes,False,1,10,bar facing burpee,1-2-3-4-5-6-7-8-9-10-9-8-7-6-5-4-3-2-1,1-2-3-4-5-6-7-8-9-10-9-8-7-6-5-4-3-2-1,reps,0,0,lb
+19,Zachary Tellier,For time,None,False,1,1,burpee,10,10,reps,0,0,lb
+19,Zachary Tellier,For time,None,False,2,1,burpee,10,10,reps,0,0,lb
+19,Zachary Tellier,For time,None,False,2,1,push-up,25,25,reps,0,0,lb
+19,Zachary Tellier,For time,None,False,3,1,burpee,10,10,reps,0,0,lb
+19,Zachary Tellier,For time,None,False,3,1,push-up,25,25,reps,0,0,lb
+19,Zachary Tellier,For time,None,False,3,1,lunge,50,50,reps,0,0,lb
+19,Zachary Tellier,For time,None,False,4,1,burpee,10,10,reps,0,0,lb
+19,Zachary Tellier,For time,None,False,4,1,push-up,25,25,reps,0,0,lb
+19,Zachary Tellier,For time,None,False,4,1,lunge,50,50,reps,0,0,lb
+19,Zachary Tellier,For time,None,False,4,1,sit-up,100,100,reps,0,0,lb
+19,Zachary Tellier,For time,None,False,5,1,burpee,10,10,reps,0,0,lb
+19,Zachary Tellier,For time,None,False,5,1,push-up,25,25,reps,0,0,lb
+19,Zachary Tellier,For time,None,False,5,1,lunge,50,50,reps,0,0,lb
+19,Zachary Tellier,For time,None,False,5,1,sit-up,100,100,reps,0,0,lb
+19,Zachary Tellier,For time,None,False,5,1,air squat,150,150,reps,0,0,lb
+25,Kalsu,For time,None,False,1,1,thruster,100,100,reps,135,95,lb
+25,Kalsu,For time,None,False,2,N/A,burpee,5,5,reps,0,0,lb
+27,Open 21.1,For time,15 minutes,False,1,6,wall walk,1-3-6-9-15-21,1-3-6-9-15-21,reps,0,0,lb
+27,Open 21.1,For time,15 minutes,False,1,6,double-under,10-30-60-90-150-210,10-30-60-90-150-210,reps,0,0,lb
+29,Linda,For time,None,False,1,10,deadlift,10-9-8-7-6-5-4-3-2-1,10-9-8-7-6-5-4-3-2-1,reps,1.5*bodyweight,1.5*bodyweight,kg
+29,Linda,For time,None,False,1,10,bench press,10-9-8-7-6-5-4-3-2-1,10-9-8-7-6-5-4-3-2-1,reps,bodyweight,bodyweight,kg
+29,Linda,For time,None,False,1,10,clean,10-9-8-7-6-5-4-3-2-1,10-9-8-7-6-5-4-3-2-1,reps,0.75*bodyweight,0.75*bodyweight,kg
+30,Filthy Fifty,For time,None,False,1,1,box jump,50,50,reps,0,0,lb
+30,Filthy Fifty,For time,None,False,1,1,jumping pull-up,50,50,reps,0,0,lb
+30,Filthy Fifty,For time,None,False,1,1,kettlebell swing,50,50,reps,1,0.75,pd
+30,Filthy Fifty,For time,None,False,1,1,walking lunge,50,50,reps,0,0,lb
+30,Filthy Fifty,For time,None,False,1,1,knees-to-elbows,50,50,reps,0,0,lb
+30,Filthy Fifty,For time,None,False,1,1,push press,50,50,reps,45,35,lb
+30,Filthy Fifty,For time,None,False,1,1,back extension,50,50,reps,0,0,lb
+30,Filthy Fifty,For time,None,False,1,1,wall ball shot,50,50,reps,20,14,lb
+30,Filthy Fifty,For time,None,False,1,1,burpee,50,50,reps,0,0,lb
+30,Filthy Fifty,For time,None,False,1,1,double-under,50,50,reps,0,0,lb
+33,Karen,For time,None,False,1,1,wall ball shot,150,150,reps,20,14,lb
+35,Open 15.5,For time,None,False,1,4,row,27-21-15-9,27-21-15-9,calories,0,0,lb
+35,Open 15.5,For time,None,False,1,4,thruster,27-21-15-9,27-21-15-9,reps,95,65,lb
+37,Helen,For time,None,False,1,3,run,400,400,meters,0,0,lb
+37,Helen,For time,None,False,1,3,kettlebell swing,21,21,reps,1.5,1,pd
+37,Helen,For time,None,False,1,3,pull-up,12,12,reps,0,0,lb
+47,Diane,For time,None,False,1,3,deadlift,21-15-9,21-15-9,reps,225,155,lb
+47,Diane,For time,None,False,1,3,handstand push-up,21-15-9,21-15-9,reps,0,0,lb
+57,Open 20.5,For time,20 minutes,False,1,1,ring muscle-up,40,40,reps,0,0,lb
+57,Open 20.5,For time,20 minutes,False,1,1,row,80,80,calories,0,0,lb
+57,Open 20.5,For time,20 minutes,False,1,1,wall ball shot,120,120,reps,20,14,lb
+58,The Payne Train,For time,None,False,1,1,run,300,300,meters,0,0,lb
+58,The Payne Train,For time,None,False,1,1,cindy,5,5,rounds,0,0,lb
+58,The Payne Train,For time,None,False,1,1,run,300,300,meters,0,0,lb
+58,The Payne Train,For time,None,False,1,1,cindy,4,4,rounds,0,0,lb
+58,The Payne Train,For time,None,False,1,1,run,300,300,meters,0,0,lb
+58,The Payne Train,For time,None,False,1,1,cindy,3,3,rounds,0,0,lb
+58,The Payne Train,For time,None,False,1,1,run,300,300,meters,0,0,lb
+58,The Payne Train,For time,None,False,1,1,cindy,2,2,rounds,0,0,lb
+58,The Payne Train,For time,None,False,1,1,run,300,300,meters,0,0,lb
+58,The Payne Train,For time,None,False,1,1,cindy,1,1,rounds,0,0,lb
+58,The Payne Train,For time,None,False,1,1,run,300,300,meters,0,0,lb
+65,Bert,For time,None,False,1,1,burpee,50,50,reps,0,0,N/A
+65,Bert,For time,None,False,1,1,run,400,400,meters,0,0,N/A
+65,Bert,For time,None,False,1,1,push-up,100,100,reps,0,0,N/A
+65,Bert,For time,None,False,1,1,run,400,400,meters,0,0,N/A
+65,Bert,For time,None,False,1,1,walking lunge,150,150,reps,0,0,N/A
+65,Bert,For time,None,False,1,1,run,400,400,meters,0,0,N/A
+65,Bert,For time,None,False,1,1,air squat,200,200,reps,0,0,N/A
+65,Bert,For time,None,False,1,1,run,400,400,meters,0,0,N/A
+65,Bert,For time,None,False,1,1,walking lunge,150,150,reps,0,0,N/A
+65,Bert,For time,None,False,1,1,run,400,400,meters,0,0,N/A
+65,Bert,For time,None,False,1,1,push-up,100,100,reps,0,0,N/A
+65,Bert,For time,None,False,1,1,run,400,400,meters,0,0,N/A
+65,Bert,For time,None,False,1,1,burpee,50,50,reps,0,0,N/A
+71,Open 19.4,For time,12 minutes,False,1,3,snatch,10,10,reps,95,65,lb
+71,Open 19.4,For time,12 minutes,False,1,3,bar facing burpee,12,12,reps,0,0,lb
+71,Open 19.4,For time,12 minutes,False,2,3,bar muscle-up,10,10,reps,0,0,lb
+71,Open 19.4,For time,12 minutes,False,2,3,bar facing burpee,12,12,reps,0,0,lb
+72,Jackie,For time,None,False,1,1,row,1000,1000,meters,0,0,lb
+72,Jackie,For time,None,False,1,1,thruster,50,50,reps,45,35,lb
+72,Jackie,For time,None,False,1,1,pull-up,30,30,reps,0,0,lb
+77,18.0,For time,None,False,1,3,dumbbell snatch,21-15-9,21-15-9,reps,50,35,lb
+77,18.0,For time,None,False,1,3,burpee over dumbbell,21-15-9,21-15-9,reps,0,0,lb
+82,Barbara,For time,None,False,1,5,pull-up,20,20,reps,0,0,lb
+82,Barbara,For time,None,False,1,5,push-up,30,30,reps,0,0,lb
+82,Barbara,For time,None,False,1,5,sit-up,40,40,reps,0,0,lb
+82,Barbara,For time,None,False,1,5,air squat,50,50,reps,0,0,lb
+86,Chipper,For time,None,True,1,1,pull-up,30,30,reps,0,0,lb
+86,Chipper,For time,None,True,1,1,wall ball shot,50,50,reps,x,x,lb
+86,Chipper,For time,None,True,1,1,sit-up,50,50,reps,0,0,lb
+86,Chipper,For time,None,True,1,1,kettlebell swing,100,100,reps,x,x,lb
+86,Chipper,For time,None,True,1,N/A,burpee,10,10,reps,0,0,lb
+102,Relentless,For time,None,True,1,1,row,2000,2000,meters,0,0,lb
+102,Relentless,For time,None,True,1,1,cindy,4,4,rounds,0,0,lb
+102,Relentless,For time,None,True,1,1,toes-to-bar,50,50,reps,0,0,lb
+102,Relentless,For time,None,True,1,1,cindy,4,4,rounds,0,0,lb
+102,Relentless,For time,None,True,1,1,power clean,50,50,reps,135,95,lb
+102,Relentless,For time,None,True,1,1,cindy,4,4,rounds,0,0,lb
+102,Relentless,For time,None,True,1,1,wall ball,50,50,reps,20,14,lb
+102,Relentless,For time,None,True,1,1,cindy,4,4,rounds,0,0,lb
+102,Relentless,For time,None,True,1,1,row,2000,2000,meters,0,0,lb
+103,Hotel Hell,For time,None,False,1,N/A,burpee,5,5,reps,0,0,lb
+103,Hotel Hell,For time,None,False,2,1,dumbbell hang clean thruster,100,100,reps,2x35,2x25,lb
+113,Durante Core,For time,None,False,1,5,hollow rock,10,10,reps,0,0,lb
+113,Durante Core,For time,None,False,1,5,v-up,10,10,reps,0,0,lb
+113,Durante Core,For time,None,False,1,5,tuck up,10,10,reps,0,0,lb
+113,Durante Core,For time,None,False,1,5,hollow hold,10,10,seconds,0,0,lb
+121,Open 20.3,For time,9 minutes,False,1,3,deadlift,21-15-9,21-15-9,reps,225,155,lb
+121,Open 20.3,For time,9 minutes,False,1,3,handstand push-up,21-15-9,21-15-9,reps,0,0,lb
+121,Open 20.3,For time,9 minutes,False,2,3,deadlift,21-15-9,21-15-9,reps,315,205,lb
+121,Open 20.3,For time,9 minutes,False,2,3,handstand walk,50,50,feet,0,0,lb
+125,12 Days of Christmas,For time,None,False,1,12,overhead walking lunge,0-0-0-0-0-0-0-0-0-0-0-12,0-0-0-0-0-0-0-0-0-0-0-12,reps,45,25,lb
+125,12 Days of Christmas,For time,None,False,1,12,burpee,0-0-0-0-0-0-0-0-0-0-11-11,0-0-0-0-0-0-0-0-0-0-11-11,reps,0,0,lb
+125,12 Days of Christmas,For time,None,False,1,12,double-under,0-0-0-0-0-0-0-0-0-10-10-10,0-0-0-0-0-0-0-0-0-10-10-10,reps,0,0,lb
+125,12 Days of Christmas,For time,None,False,1,12,box jump,0-0-0-0-0-0-0-0-9-9-9-9,0-0-0-0-0-0-0-0-9-9-9-9,reps,0,0,lb
+125,12 Days of Christmas,For time,None,False,1,12,knees-to-elbow,0-0-0-0-0-0-0-8-8-8-8-8,0-0-0-0-0-0-0-8-8-8-8-8,reps,0,0,lb
+125,12 Days of Christmas,For time,None,False,1,12,pull-up,0-0-0-0-0-0-7-7-7-7-7-7,0-0-0-0-0-0-7-7-7-7-7-7,reps,0,0,lb
+125,12 Days of Christmas,For time,None,False,1,12,kettlebell swing,0-0-0-0-0-6-6-6-6-6-6-6,0-0-0-0-0-6-6-6-6-6-6-6,reps,53,35,lb
+125,12 Days of Christmas,For time,None,False,1,12,power snatch,0-0-0-0-5-5-5-5-5-5-5-5,0-0-0-0-5-5-5-5-5-5-5-5,reps,75,55,lb
+125,12 Days of Christmas,For time,None,False,1,12,power clean,0-0-0-4-4-4-4-4-4-4-4-4,0-0-0-4-4-4-4-4-4-4-4-4,reps,75,55,lb
+125,12 Days of Christmas,For time,None,False,1,12,push press,0-0-3-3-3-3-3-3-3-3-3-3,0-0-3-3-3-3-3-3-3-3-3-3,reps,75,55,lb
+125,12 Days of Christmas,For time,None,False,1,12,thruster,0-2-2-2-2-2-2-2-2-2-2-2,0-2-2-2-2-2-2-2-2-2-2-2,reps,75,55,lb
+125,12 Days of Christmas,For time,None,False,1,12,sumo deadlift high-pull,1,1,reps,75,55,lb
+137,Oh No Curtis P,For time,None,False,1,100,power clean,1,1,reps,105,70,lb
+137,Oh No Curtis P,For time,None,False,1,100,lunge,1,1,reps,105,70,lb
+137,Oh No Curtis P,For time,None,False,1,100,push press,1,1,reps,105,70,lb
+143,Bradley,For time,None,False,1,10,sprint,100,100,meters,0,0,lb
+143,Bradley,For time,None,False,1,10,pull-up,10,10,reps,0,0,lb
+143,Bradley,For time,None,False,1,10,sprint,100,100,meters,0,0,lb
+143,Bradley,For time,None,False,1,10,burpee,10,10,reps,0,0,lb
+147,Death Race,For time,None,False,1,5,assault bike,15,10,calories,0,0,lb
+147,Death Race,For time,None,False,1,5,burpee,10,10,reps,0,0,lb
+150,Blackjack,For time,None,False,1,20,push-up,20-19-18-17-16-15-14-13-12-11-10-9-8-7-6-5-4-3-2-1,20-19-18-17-16-15-14-13-12-11-10-9-8-7-6-5-4-3-2-1,reps,0,0,lb
+150,Blackjack,For time,None,False,1,20,sit-up,1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20,1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20,reps,0,0,lb
+154,Goddessmaker,For time,None,False,1,6,goddessmaker,8,8,reps,2x35,2x25,lb
+154,Goddessmaker,For time,None,False,1,6,run,200,200,meters,0,0,lb
+155,Cardio Complex,For time,None,False,1,4,row,1000-750-500-250,1000-750-500-250,meters,0,0,lb
+155,Cardio Complex,For time,None,False,1,4,assault air bike,1-0.8-0.6-0.4,1-0.8-0.6-0.4,miles,0,0,lb
+155,Cardio Complex,For time,None,False,1,4,single-under,200-150-100-50,200-150-100-50,reps,0,0,lb
+162,Fatal 40,For time,None,False,1,1,run,400,400,meters,0,0,lb
+162,Fatal 40,For time,None,False,1,1,wall ball shot,40,40,reps,20,14,lb
+162,Fatal 40,For time,None,False,1,1,run,400,400,meters,0,0,lb
+162,Fatal 40,For time,None,False,1,1,hang clean,40,40,reps,95,65,lb
+162,Fatal 40,For time,None,False,1,1,run,400,400,meters,0,0,lb
+162,Fatal 40,For time,None,False,1,1,pull-up,40,40,reps,0,0,lb
+162,Fatal 40,For time,None,False,1,1,run,400,400,meters,0,0,lb
+162,Fatal 40,For time,None,False,1,1,deadlifts,40,40,reps,95,65,lb
+162,Fatal 40,For time,None,False,1,1,run,400,400,meters,0,0,lb
+162,Fatal 40,For time,None,False,1,1,push-up,40,40,reps,0,0,lb
+162,Fatal 40,For time,None,False,1,1,run,400,400,meters,0,0,lb
+162,Fatal 40,For time,None,False,1,1,box jump,40,40,reps,0,0,lb
+162,Fatal 40,For time,None,False,1,1,run,400,400,meters,0,0,lb
+162,Fatal 40,For time,None,False,1,1,kettlebell swing,40,40,reps,1.5,1,pd
+162,Fatal 40,For time,None,False,1,1,run,400,400,meters,0,0,lb
+162,Fatal 40,For time,None,False,1,1,toes-to-bar,40,40,reps,0,0,lb
+162,Fatal 40,For time,None,False,1,1,run,400,400,meters,0,0,lb
+162,Fatal 40,For time,None,False,1,1,air squat,40,40,reps,0,0,lb
+162,Fatal 40,For time,None,False,1,1,run,400,400,meters,0,0,lb
+162,Fatal 40,For time,None,False,1,1,hang snatch,40,40,reps,95,65,lb
+162,Fatal 40,For time,None,False,1,1,run,400,400,meters,0,0,lb
+162,Fatal 40,For time,None,False,1,1,double-under,40,40,reps,0,0,lb
+162,Fatal 40,For time,None,False,1,1,run,400,400,meters,0,0,lb
+162,Fatal 40,For time,None,False,1,1,sit-up,40,40,reps,0,0,lb
+162,Fatal 40,For time,None,False,1,1,run,400,400,meters,0,0,lb
+162,Fatal 40,For time,None,False,1,1,burpee,40,40,reps,0,0,lb
+162,Fatal 40,For time,None,False,1,1,run,400,400,meters,0,0,lb
+188,Wade,For time,40 minutes,True,1,1,row,2022,2022,meters,0,0,kg
+188,Wade,For time,40 minutes,True,2,4,mountain climber,31,31,reps,0,0,kg
+188,Wade,For time,40 minutes,True,2,4,dumbbell shoulder-to-overhead,31,31,reps,22.5,15,kg
+188,Wade,For time,40 minutes,True,2,4,burpee,31,31,reps,0,0,kg
+188,Wade,For time,40 minutes,True,2,4,dumbbell hang clean and jerk,31,31,reps,22.5,15,kg
+188,Wade,For time,40 minutes,True,2,4,air squat,31,31,reps,0,0,kg
+188,Wade,For time,40 minutes,True,2,4,dumbbell deadlift,31,31,reps,22.5,15,kg
+188,Wade,For time,40 minutes,True,3,1,row,2022,2022,meters,0,0,kg
+194,Anna,For time,None,True,1,1,run,1,1,miles,0,0,kg
+194,Anna,For time,None,True,1,1,box jump over,90,90,reps,0,0,kg
+194,Anna,For time,None,True,1,1,kettlebell swing,80,80,reps,24,16,kg
+194,Anna,For time,None,True,1,1,burpee,70,70,reps,0,0,kg
+194,Anna,For time,None,True,1,1,wall ball shot,60,60,reps,9,6,kg
+194,Anna,For time,None,True,1,1,plate overhead lunge,50,50,reps,15,10,kg
+194,Anna,For time,None,True,1,1,toes-to-bar,40,40,reps,0,0,kg
+194,Anna,For time,None,True,1,1,kettlebell snatch,30,30,reps,24,16,kg
+194,Anna,For time,None,True,1,1,pull-up,20,20,reps,0,0,kg
+194,Anna,For time,None,True,1,1,run,1,1,miles,0,0,kg
+194,Anna,For time,None,True,1,1,pull-up,20,20,reps,0,0,kg
+194,Anna,For time,None,True,1,1,kettlebell snatch,30,30,reps,24,16,kg
+194,Anna,For time,None,True,1,1,toes-to-bar,40,40,reps,0,0,kg
+194,Anna,For time,None,True,1,1,plate overhead lunge,50,50,reps,15,10,kg
+194,Anna,For time,None,True,1,1,wall ball shot,60,60,reps,9,6,kg
+194,Anna,For time,None,True,1,1,burpee,70,70,reps,0,0,kg
+194,Anna,For time,None,True,1,1,kettlebell swing,80,80,reps,24,16,kg
+194,Anna,For time,None,True,1,1,box jump over,90,90,reps,0,0,kg
+194,Anna,For time,None,True,1,1,run,1,1,miles,0,0,kg
+215,Lupo,For time,50 minutes,True,1,1,row,1943,1943,meters,0,0,lb
+215,Lupo,For time,50 minutes,True,2,1,wall ball shot,100,100,reps,20,14,lb
+215,Lupo,For time,50 minutes,True,2,1,deadlift,90,90,reps,135,95,lb
+215,Lupo,For time,50 minutes,True,2,1,hand release push-up,80,80,reps,0,0,lb
+215,Lupo,For time,50 minutes,True,2,1,box jump,70,70,reps,0,0,lb
+215,Lupo,For time,50 minutes,True,2,1,toes-to-bar,60,60,reps,0,0,lb
+215,Lupo,For time,50 minutes,True,2,1,burpee,50,50,reps,0,0,lb
+215,Lupo,For time,50 minutes,True,2,1,power clean,40,40,reps,135,95,lb
+215,Lupo,For time,50 minutes,True,2,1,push press,30,30,reps,135,95,lb
+215,Lupo,For time,50 minutes,True,2,1,lunge,20,20,reps,20,14,lb
+215,Lupo,For time,50 minutes,True,2,1,thruster,10,10,reps,135,95,lb
+215,Lupo,For time,50 minutes,True,3,1,row,1967,1967,meters,0,0,lb
+225,Coffland,For time,None,False,1,1,hang hold,6,6,minutes,0,0,lb
+225,Coffland,For time,None,False,2,N/A,run,800,800,meters,0,0,lb
+225,Coffland,For time,None,False,2,N/A,push-up,30,30,reps,0,0,lb
+227,Augie & Bear,For time,None,True,1,1,box step-up,144,144,reps,20,15,lb
+227,Augie & Bear,For time,None,True,2,7,bear complex,5,5,sets,165,115,lb
+227,Augie & Bear,For time,None,True,2,7,pull-up,23,23,reps,0,0,lb
+227,Augie & Bear,For time,None,True,3,1,rope climb,2,2,reps,20,15,lb
+229,Unconventional Full Body,For time,None,False,1,3,dumbbell bench press,15-10-5,15-10-5,reps,2x50,2x40,lb
+229,Unconventional Full Body,For time,None,False,1,3,farmer's carry,10,10,meters,2x50,2x40,lb
+229,Unconventional Full Body,For time,None,False,1,3,dumbbell bent over row,15-10-5,15-10-5,reps,2x50,2x40,lb
+229,Unconventional Full Body,For time,None,False,1,3,farmer's carry,10,10,meters,2x50,2x40,lb
+229,Unconventional Full Body,For time,None,False,1,3,dumbbell front rack squat,15-10-5,15-10-5,reps,2x50,2x40,lb
+229,Unconventional Full Body,For time,None,False,1,3,farmer's carry,10,10,meters,2x50,2x40,lb
+229,Unconventional Full Body,For time,None,False,1,3,dumbbell deadlift,15-10-5,15-10-5,reps,2x50,2x40,lb
+229,Unconventional Full Body,For time,None,False,1,3,farmer's carry,10,10,meters,2x50,2x40,lb
+233,Colson,For time,None,False,1,28,deadlift,3,3,reps,135,95,lb
+233,Colson,For time,None,False,1,28,power clean,6,6,reps,135,95,lb
+233,Colson,For time,None,False,1,28,air bike,9,9,calories,0,0,lb
+233,Colson,For time,None,False,1,28,wall walk/bar muscle-up,3,3,reps,0,0,lb
+234,Freedom Forces,For time,None,True,1,2,buddy carry,200,200,meters,partner's weight,partner's weight,lb
+234,Freedom Forces,For time,None,True,1,2,planking partner burpee,20,20,reps,0,0,lb
+234,Freedom Forces,For time,None,True,2,10,synchronized pull-up,8,8,reps,0,0,lb
+234,Freedom Forces,For time,None,True,2,10,synchronized push-up,12,12,reps,0,0,lb
+243,Black Hole,For time,None,False,1,5,row,60-50-40-30-20,60-50-40-30-20,calories,0,0,N/A
+246,Shakesby,For time,None,False,1,4,american kettlebell swing,13,13,reps,24,16,kg
+246,Shakesby,For time,None,False,1,4,push-up,7,7,reps,0,0,kg
+246,Shakesby,For time,None,False,1,4,air squat,75,75,reps,0,0,kg
+246,Shakesby,For time,None,False,2,4,burpee over bar,6,6,reps,0,0,kg
+246,Shakesby,For time,None,False,2,4,thruster,9,9,reps,40,30,kg
+246,Shakesby,For time,None,False,2,4,row,19,19,calories,0,0,kg
+248,Sh!t Show 230314,For time,None,True,1,30,bar facing burpee,3,3,reps,0,0,lb
+248,Sh!t Show 230314,For time,None,True,1,30,power clean,3,3,reps,135,95,lb
+248,Sh!t Show 230314,For time,None,True,1,30,front squat,3,3,reps,135,95,lb
+248,Sh!t Show 230314,For time,None,True,1,30,push jerk,3,3,reps,135,95,lb
+248,Sh!t Show 230314,For time,None,True,1,30,bar facing burpee,3,3,reps,0,0,lb
+248,Sh!t Show 230314,For time,None,True,2,N/A,partner run,100,100,meters,0,0,lb
+253,21-15-9 Complex,For time,None,False,1,3,deadlift,8-6-4,8-6-4,reps,155,105,lb
+253,21-15-9 Complex,For time,None,False,1,3,clean,7-5-3,7-5-3,reps,155,105,lb
+253,21-15-9 Complex,For time,None,False,1,3,snatch,6-4-2,6-4-2,reps,155,105,lb
+253,21-15-9 Complex,For time,None,False,1,3,pull-up,8-6-4,8-6-4,reps,0,0,lb
+253,21-15-9 Complex,For time,None,False,1,3,chest-to-bar pull-up,7-5-3,7-5-3,reps,0,0,lb
+253,21-15-9 Complex,For time,None,False,1,3,bar muscle-up,6-4-2,6-4-2,reps,0,0,lb
+1008,Luce,For time,None,False,1,3,run,1000,1000,meters,20,14,lb
+1008,Luce,For time,None,False,1,3,muscle-up,10,10,reps,20,14,lb
+1008,Luce,For time,None,False,1,3,air squat,100,100,reps,20,14,lb
+1167,Help with heart,For time,None,False,1,1,run,1600,1600,meters,0,0,lb
+1167,Help with heart,For time,None,False,2,5,burpees,20,20,reps,0,0,lb
+1167,Help with heart,For time,None,False,2,5,single arm dumbbell snatch,10,10,reps,50,35,lb
+1167,Help with heart,For time,None,False,2,5,single arm dumbbell thruster,10,10,reps,50,35,lb
+1167,Help with heart,For time,None,False,2,5,single arm alternating dumbbell devil press,10,10,reps,50,35,lb
+1167,Help with heart,For time,None,False,3,1,run,400,400,meters,50,35,lb
+258,Erin,For time,None,False,1,5,dumbbell split clean,15,15,reps,40,30,lb
+258,Erin,For time,None,False,1,5,pull-up,21,21,reps,0,0,lb
+1059,BurpFran,For time,None,False,1,3,dumbbell_thruster,21-15-9,21-15-9,reps,50,35,lb
+1059,BurpFran,For time,None,False,1,3,burpee,21-15-9,21-15-9,reps,0,0,lb
+1207,Light Linda,For time,None,False,1,8,deadlift,24-21-18-15-12-9-6-3,24-21-18-15-12-9-6-3,reps,bodyweight,bodyweight,kg
+1207,Light Linda,For time,None,False,1,8,bench press,24-21-18-15-12-9-6-3,24-21-18-15-12-9-6-3,reps,3/4*bodyweight,3/4*bodyweight,kg
+1207,Light Linda,For time,None,False,1,8,squat clean,24-21-18-15-12-9-6-3,24-21-18-15-12-9-6-3,reps,1/2*bodyweight,1/2*bodyweight,kg
+982,Kutschbach,For time,None,False,1,7,back squat,11,11,reps,185,135,lb
+982,Kutschbach,For time,None,False,1,7,jerk,10,10,reps,135,95,lb
+785,Spc Justin Hebert,For time,None,False,1,1,burpee,17,17,reps,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,run,400,400,meters,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,air squat,21,21,reps,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,burpee,17,17,reps,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,run,400,400,meters,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,push-up,28,28,reps,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,burpee,17,17,reps,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,run,400,400,meters,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,lunge,26,26,reps,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,burpee,17,17,reps,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,run,400,400,meters,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,air squat,21,21,reps,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,burpee,17,17,reps,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,run,400,400,meters,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,push-up,28,28,reps,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,burpee,17,17,reps,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,run,400,400,meters,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,lunge,26,26,reps,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,burpee,17,17,reps,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,run,400,400,meters,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,push-up,28,28,reps,0,0,N/A
+785,Spc Justin Hebert,For time,None,False,1,1,run,400,400,meters,0,0,N/A
+378,Ryan,For time,None,False,1,5,muscle-up,7,7,reps,0,0,lb
+378,Ryan,For time,None,False,1,5,target burpee,21,21,reps,0,0,lb
+572,Highway to hell,For time,None,False,1,1,assault air bike,5,5,miles,0,0,lb
+572,Highway to hell,For time,None,False,2,N/A,air squat,50,50,reps,0,0,lb
+572,Highway to hell,For time,None,False,2,N/A,push-up,50,50,reps,0,0,lb
+572,Highway to hell,For time,None,False,2,N/A,abmat sit-up,50,50,reps,0,0,lb
+776,The thirteen,For time,None,False,1,1,dumbbell devil press,13,13,reps,22.5,15,kg
+776,The thirteen,For time,None,False,1,1,dumbbell box step up,12,12,reps,22.5,15,kg
+776,The thirteen,For time,None,False,1,1,dumbbell front rack lunge,11,11,reps,22.5,15,kg
+776,The thirteen,For time,None,False,1,1,row,10,10,calories,0,0,kg
+776,The thirteen,For time,None,False,1,1,v-up,9,9,reps,0,0,kg
+776,The thirteen,For time,None,False,1,1,power snatch,8,8,reps,45,30,kg
+776,The thirteen,For time,None,False,1,1,knees-to-elbows,7,7,reps,0,0,kg
+776,The thirteen,For time,None,False,1,1,pull-up,6,6,reps,0,0,kg
+776,The thirteen,For time,None,False,1,1,thruster,5,5,reps,45,30,kg
+776,The thirteen,For time,None,False,1,1,hand-release push-up,4,4,reps,0,0,kg
+776,The thirteen,For time,None,False,1,1,burpee box jump over,3,3,reps,0,0,kg
+776,The thirteen,For time,None,False,1,1,deadlift,2,2,reps,45,30,kg
+776,The thirteen,For time,None,False,1,1,bear complex,1,1,reps,45,30,kg
+1236,Supply drill,For time,None,False,1,10,push-up,20,20,reps,0,0,lb
+1236,Supply drill,For time,None,False,1,10,air squat,20,20,reps,0,0,lb
+1236,Supply drill,For time,None,False,1,10,mountain climber,20,20,reps,0,0,lb
+1236,Supply drill,For time,None,False,1,10,jumping jack,20,20,reps,0,0,lb
+1291,Gayoso,For time,None,False,1,3,burpee pull-up,15,15,reps,0,0,lb
+1291,Gayoso,For time,None,False,1,3,jump squat,48,48,reps,0,0,lb
+1291,Gayoso,For time,None,False,1,3,sit-up,40,40,reps,0,0,lb
+1291,Gayoso,For time,None,False,1,3,hand-release push-up,27,27,reps,0,0,lb
+1291,Gayoso,For time,None,False,1,3,lunge,20,20,reps,0,0,lb
+1291,Gayoso,For time,None,False,1,3,burpee pull-up,15,15,reps,0,0,lb
+1291,Gayoso,For time,None,False,1,3,run,1,1,miles,0,0,lb
+330,Max El Hag,For time,24 minutes,False,1,3,toes-to-bar,5,5,reps,0,0,lb
+330,Max El Hag,For time,24 minutes,False,1,3,bench press,10,10,reps,95,65,lb
+330,Max El Hag,For time,24 minutes,False,2,3,toes-to-bar,6,6,reps,0,0,lb
+330,Max El Hag,For time,24 minutes,False,2,3,bench press,8,8,reps,135,95,lb
+330,Max El Hag,For time,24 minutes,False,3,3,toes-to-bar,7,7,reps,0,0,lb
+330,Max El Hag,For time,24 minutes,False,3,3,bench press,6,6,reps,185,125,lb
+330,Max El Hag,For time,24 minutes,False,4,3,toes-to-bar,8,8,reps,0,0,lb
+330,Max El Hag,For time,24 minutes,False,4,3,bench press,4,4,reps,225,155,lb
+330,Max El Hag,For time,24 minutes,False,5,3,toes-to-bar,9,9,reps,0,0,lb
+330,Max El Hag,For time,24 minutes,False,5,3,bench press,2,2,reps,245,165,lb
+330,Max El Hag,For time,24 minutes,False,6,3,toes-to-bar,10,10,reps,0,0,lb
+330,Max El Hag,For time,24 minutes,False,6,3,bench press,1,1,reps,265,185,lb
+292,34 strong,For time,15 minutes,True,1,1,row,34,34,calories,0,0,lb
+292,34 strong,For time,15 minutes,True,2,1,ring muscle-up,10,10,reps,0,0,lb
+292,34 strong,For time,15 minutes,True,2,1,squat snatch,6,6,reps,135,95,lb
+292,34 strong,For time,15 minutes,True,2,1,bar muscle-up,12,12,reps,0,0,lb
+292,34 strong,For time,15 minutes,True,2,1,squat clean,6,6,reps,185,125,lb
+292,34 strong,For time,15 minutes,True,3,1,synchronized chest-to-bar pull-up,15,15,reps,0,0,lb
+292,34 strong,For time,15 minutes,True,3,1,power snatch,2,2,reps,155,105,lb
+292,34 strong,For time,15 minutes,True,3,1,synchronized pull-up,15,15,reps,0,0,lb
+292,34 strong,For time,15 minutes,True,3,1,power clean,2,2,reps,225,155,lb
+1076,Celiz,For time,None,False,1,1,run,1,1,miles,20,15,lb
+1076,Celiz,For time,None,False,1,1,hand-release push-up,75,75,reps,20,15,lb
+1076,Celiz,For time,None,False,1,1,air squat,75,75,reps,20,15,lb
+1076,Celiz,For time,None,False,1,1,run,1,1,miles,20,15,lb
+1076,Celiz,For time,None,False,1,1,sit-up,75,75,reps,20,15,lb
+1076,Celiz,For time,None,False,1,1,box jump,75,75,reps,20,15,lb
+1172,Tommy,For time,None,False,1,13,sandbag carry,100,100,meters,150,100,lb
+1172,Tommy,For time,None,False,1,13,pull-up,7,7,reps,0,0,lb
+1172,Tommy,For time,None,False,1,13,sandbag over shoulder toss,16,16,reps,150,100,lb
+1172,Tommy,For time,None,False,1,13,sandbag squat,15,15,reps,150,100,lb
+388,Riley,For time,None,False,1,1,run,1.5,1.5,miles,20,14,lb
+388,Riley,For time,None,False,1,1,burpee,150,150,reps,20,14,lb
+388,Riley,For time,None,False,1,1,run,1.5,1.5,miles,20,14,lb

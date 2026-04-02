@@ -1,0 +1,254 @@
+id,workout_name,workout_type,time_cap,partner_workout,cycle_number,number_of_rounds,movement,count_male,count_female,unit,weight_male,weight_female,weight_unit
+24,Mikko's Triangle,EMOM,39 minutes,False,1,10,row,x,x,calories,0,0,lb
+24,Mikko's Triangle,EMOM,39 minutes,False,1,10,skierg,x,x,calories,0,0,lb
+24,Mikko's Triangle,EMOM,39 minutes,False,1,10,assault bike,x,x,calories,0,0,lb
+24,Mikko's Triangle,EMOM,39 minutes,False,1,10,rest,1,1,minutes,0,0,lb
+60,Macho Man,EMOM,None,False,1,max,power clean,3,3,reps,185,135,lb
+60,Macho Man,EMOM,None,False,1,max,front squat,3,3,reps,185,135,lb
+60,Macho Man,EMOM,None,False,1,max,jerk,3,3,reps,185,135,lb
+73,Death by...Anything,EMOM,None,False,1,max,exercise name,round_number,round_number,reps,0,0,lb
+80,Chelsea,EMOM,30 minutes,False,1,30,pull-up,5,5,reps,0,0,lb
+80,Chelsea,EMOM,30 minutes,False,1,30,push-up,10,10,reps,0,0,lb
+80,Chelsea,EMOM,30 minutes,False,1,30,air squat,15,15,reps,0,0,lb
+111,Death by Assault,EMOM,None,False,1,max,assault bike,3*round_number,3*round_number,calories,0,0,lb
+151,Bergeron Beep Test,EMOM,None,False,1,max,thruster,7,7,reps,75,55,lb
+151,Bergeron Beep Test,EMOM,None,False,1,max,pull-up,7,7,reps,0,0,lb
+151,Bergeron Beep Test,EMOM,None,False,1,max,burpee,7,7,reps,0,0,lb
+173,Death by Cardio,EMOM,None,False,1,max,row,9+round_number,9+round_number,calories,0,0,lb
+173,Death by Cardio,EMOM,None,False,1,max,ski,9+round_number,9+round_number,calories,0,0,lb
+173,Death by Cardio,EMOM,None,False,1,max,bike,9+round_number,9+round_number,calories,0,0,lb
+211,Saffa,EMOM,Nones,False,1,1,burpee,20,20,reps,0,0,kg
+211,Saffa,EMOM,Nones,False,2,4,row,15,12,calories,0,0,kg
+211,Saffa,EMOM,Nones,False,2,4,plate ground-to-overhead,20,15,reps,20,10,kg
+211,Saffa,EMOM,Nones,False,2,4,sit-up,20,15,reps,0,0,kg
+211,Saffa,EMOM,Nones,False,2,4,devil press thruster,6,4,reps,2x16,2x12,kg
+211,Saffa,EMOM,Nones,False,2,4,rest,1,1,minutes,0,0,kg
+211,Saffa,EMOM,Nones,False,3,5,kettlebell deadlift,6,6,reps,24,20,kg
+211,Saffa,EMOM,Nones,False,3,5,kettlebell swing,6,6,reps,24,20,kg
+211,Saffa,EMOM,Nones,False,3,5,kettlebell thruster,6,6,reps,24,20,kg
+211,Saffa,EMOM,Nones,False,3,5,single-under,50,50,reps,24,20,kg
+211,Saffa,EMOM,Nones,False,3,5,alternating dumbbell snatch,12,12,reps,24,20,kg
+211,Saffa,EMOM,Nones,False,3,5,up down,10,6,reps,24,20,kg
+211,Saffa,EMOM,Nones,False,4,1,burpee,18,18,reps,0,0,kg
+216,Death by Duo,EMOM,24 minutes,False,1,max,pull-up,round_number,round_number,reps,0,0,kg
+216,Death by Duo,EMOM,24 minutes,False,1,max,kettlebell swing,round_number,round_number,reps,24,16,kg
+216,Death by Duo,EMOM,24 minutes,False,2,max,power clean,round_number,round_number,reps,95,65,lb
+216,Death by Duo,EMOM,24 minutes,False,2,max,push-up,round_number,round_number,reps,0,0,lb
+249,Death Row,EMOM,20 minutes,False,1,10,row,20,20,calories,0,0,lb
+249,Death Row,EMOM,20 minutes,False,1,10,burpee,15,15,reps,0,0,lb
+265,Melt Programming Metcon 02/09/2024,EMOM,35 minutes,False,1,7,any machine,40,40,seconds,0,0,lb
+265,Melt Programming Metcon 02/09/2024,EMOM,35 minutes,False,1,7,barbell deadlift,10,10,reps,bodyweight,bodyweight,lb
+265,Melt Programming Metcon 02/09/2024,EMOM,35 minutes,False,1,7,run,200,200,meters,0,0,lb
+265,Melt Programming Metcon 02/09/2024,EMOM,35 minutes,False,1,7,pull-up,5,5,reps,0,0,lb
+265,Melt Programming Metcon 02/09/2024,EMOM,35 minutes,False,1,7,push-up,10,10,reps,0,0,lb
+265,Melt Programming Metcon 02/09/2024,EMOM,35 minutes,False,1,7,air squat,15,15,reps,0,0,lb
+265,Melt Programming Metcon 02/09/2024,EMOM,35 minutes,False,1,7,plank hold,50,50,seconds,0,0,lb
+295,Orbison,EMOM,20 minutes,False,1,20,burpee,4,4,reps,0,0,lb
+295,Orbison,EMOM,20 minutes,False,1,20,air squat,6,6,reps,0,0,lb
+295,Orbison,EMOM,20 minutes,False,1,20,sit-up,8,8,reps,0,0,lb
+311,Coach Ivan 30/01/24,EMOM,16 minutes,False,1,8,power clean,3,3,reps,60,45,kg
+311,Coach Ivan 30/01/24,EMOM,16 minutes,False,1,8,front squat,3,3,reps,60,45,kg
+311,Coach Ivan 30/01/24,EMOM,16 minutes,False,1,8,push jerk,3,3,reps,60,45,kg
+311,Coach Ivan 30/01/24,EMOM,16 minutes,False,1,8,hand-release push-up,3,3,reps,0,0,kg
+311,Coach Ivan 30/01/24,EMOM,16 minutes,False,1,8,wall ball,3,3,reps,9,6,kg
+311,Coach Ivan 30/01/24,EMOM,16 minutes,False,1,8,chest-to-bar pull-up,3,3,reps,0,0,kg
+322,Hyrox Mash,EMOM,40 minutes,False,1,10,ski,max,max,calories,0,0,kg
+322,Hyrox Mash,EMOM,40 minutes,False,1,10,wall ball,max,max,reps,9,6,kg
+322,Hyrox Mash,EMOM,40 minutes,False,1,10,row,max,max,calories,0,0,kg
+322,Hyrox Mash,EMOM,40 minutes,False,1,10,burpee,max,max,reps,0,0,kg
+335,Ides of March,EMOM,23 minutes,False,1,3,bench press,10,10,reps,185,95,lb
+335,Ides of March,EMOM,23 minutes,False,1,3,rest,1,1,minutes,0,0,lb
+335,Ides of March,EMOM,23 minutes,False,1,3,front squat,10,10,reps,185,95,lb
+335,Ides of March,EMOM,23 minutes,False,1,3,rest,1,1,minutes,0,0,lb
+335,Ides of March,EMOM,23 minutes,False,1,3,pull-up,10,10,reps,0,0,lb
+335,Ides of March,EMOM,23 minutes,False,1,3,rest,1,1,minutes,0,0,lb
+335,Ides of March,EMOM,23 minutes,False,1,3,assault air bike,10,10,calories,0,0,lb
+335,Ides of March,EMOM,23 minutes,False,1,3,rest,1,1,minutes,0,0,lb
+368,Hang in There Partner,EMOM,20 minutes,True,1,10,thruster,5,5,reps,95,65,lb
+368,Hang in There Partner,EMOM,20 minutes,True,1,10,burpee,5,5,reps,0,0,lb
+368,Hang in There Partner,EMOM,20 minutes,True,2,10,bar hang,x,x,seconds,0,0,lb
+383,Melt Programming MetCon 01/23/2023,EMOM,24 minutes,False,1,6,dumbbell left arm devil press,4,4,reps,50,30,lb
+383,Melt Programming MetCon 01/23/2023,EMOM,24 minutes,False,1,6,dumbbell right arm devil press,4,4,reps,50,30,lb
+383,Melt Programming MetCon 01/23/2023,EMOM,24 minutes,False,1,6,air bike,12,8,calories,0,0,lb
+383,Melt Programming MetCon 01/23/2023,EMOM,24 minutes,False,1,6,dumbbell left arm hang clean and jerk,8,8,reps,50,30,lb
+383,Melt Programming MetCon 01/23/2023,EMOM,24 minutes,False,1,6,dumbbell right arm hang clean and jerk,8,8,reps,50,30,lb
+383,Melt Programming MetCon 01/23/2023,EMOM,24 minutes,False,1,6,ghd sit-up / toes to bar,12,12,reps,0,0,lb
+392,Day 5,EMOM,40 minutes,False,1,10,air squat,5,5,reps,0,0,lb
+392,Day 5,EMOM,40 minutes,False,1,10,jump squat,5,5,reps,0,0,lb
+392,Day 5,EMOM,40 minutes,False,1,10,push-up,5,5,reps,0,0,lb
+392,Day 5,EMOM,40 minutes,False,1,10,clap push-up,5,5,reps,0,0,lb
+392,Day 5,EMOM,40 minutes,False,1,10,sit-up,5,5,reps,0,0,lb
+392,Day 5,EMOM,40 minutes,False,1,10,v-up,5,5,reps,0,0,lb
+392,Day 5,EMOM,40 minutes,False,1,10,strict handstand push-up,5,5,reps,0,0,lb
+392,Day 5,EMOM,40 minutes,False,1,10,kipping handstand push-up,5,5,reps,0,0,lb
+419,Metcon 12/127/2023,EMOM,30 minutes,False,1,5,row,12,12,calories,0,0,lb
+419,Metcon 12/127/2023,EMOM,30 minutes,False,2,5,dumbbell curl to press,12,12,reps,25,10,lb
+419,Metcon 12/127/2023,EMOM,30 minutes,False,3,5,feet elevated goblet squat,12,12,reps,60,40,lb
+419,Metcon 12/127/2023,EMOM,30 minutes,False,4,5,strict pull-up,6,6,reps,0,0,lb
+419,Metcon 12/127/2023,EMOM,30 minutes,False,5,5,dumbbell chest press,12,12,reps,50,30,lb
+419,Metcon 12/127/2023,EMOM,30 minutes,False,6,5,row,12,12,calories,0,0,lb
+470,Gonzalez,EMOM,30 minutes,False,1,6,wall ball shots,15,15,reps,20,14,lb
+470,Gonzalez,EMOM,30 minutes,False,1,6,ski erg,15,15,calories,0,0,lb
+470,Gonzalez,EMOM,30 minutes,False,1,6,single arm devil press,10,10,reps,53,35,lb
+470,Gonzalez,EMOM,30 minutes,False,1,6,run,200,200,meters,0,0,lb
+470,Gonzalez,EMOM,30 minutes,False,1,6,rest,1,1,minute,0,0,lb
+484,Assault-Con,EMOM,40 minutes,False,1,4,row,500,500,meters,0,0,lb
+484,Assault-Con,EMOM,40 minutes,False,1,4,run,400,400,meters,0,0,lb
+484,Assault-Con,EMOM,40 minutes,False,1,4,assault air bike,1,1,miles,0,0,lb
+484,Assault-Con,EMOM,40 minutes,False,1,4,air squat,20,20,reps,0,0,lb
+484,Assault-Con,EMOM,40 minutes,False,1,4,push-up,15,15,reps,0,0,lb
+484,Assault-Con,EMOM,40 minutes,False,1,4,pull-up,10,10,reps,0,0,lb
+515,Heat Wave,EMOM,30 minutes,False,1,6,run,100,100,meters,0,0,lb
+515,Heat Wave,EMOM,30 minutes,False,1,6,single arm dumbbell deadlift,12,12,reps,50,35,lb
+515,Heat Wave,EMOM,30 minutes,False,1,6,single arm dumbbell power clean,9,9,reps,50,35,lb
+515,Heat Wave,EMOM,30 minutes,False,1,6,single arm dumbbell push jerk,6,6,reps,50,35,lb
+515,Heat Wave,EMOM,30 minutes,False,1,6,bike,10,8,calories,0,0,lb
+515,Heat Wave,EMOM,30 minutes,False,1,6,single arm dumbbell deadlift,12,12,reps,50,35,lb
+515,Heat Wave,EMOM,30 minutes,False,1,6,single arm dumbbell power clean,9,9,reps,50,35,lb
+515,Heat Wave,EMOM,30 minutes,False,1,6,single arm dumbbell push jerk,6,6,reps,50,35,lb
+515,Heat Wave,EMOM,30 minutes,False,1,6,burpee,max,max,reps,0,0,lb
+574,Robert Comley,EMOM,28 minutes,False,1,1,burpee,20,20,reps,0,0,lb
+574,Robert Comley,EMOM,28 minutes,False,2,4,devil press,11,11,reps,50,35,lb
+574,Robert Comley,EMOM,28 minutes,False,2,4,push-up hold,x,x,seconds,0,0,lb
+574,Robert Comley,EMOM,28 minutes,False,2,4,thruster,11,11,reps,50,35,lb
+574,Robert Comley,EMOM,28 minutes,False,2,4,farmer's walk hold,x,x,seconds,0,0,lb
+574,Robert Comley,EMOM,28 minutes,False,2,4,plank rock,11,11,reps,0,0,lb
+574,Robert Comley,EMOM,28 minutes,False,2,4,plank hold,x,x,seconds,0,0,lb
+574,Robert Comley,EMOM,28 minutes,False,2,4,alternating lunge,11,11,reps,0,0,lb
+574,Robert Comley,EMOM,28 minutes,False,2,4,wall sit,x,x,seconds,0,0,lb
+574,Robert Comley,EMOM,28 minutes,False,2,4,sprinter sit-up,11,11,reps,0,0,lb
+574,Robert Comley,EMOM,28 minutes,False,2,4,pogos,x,x,seconds,0,0,lb
+574,Robert Comley,EMOM,28 minutes,False,2,4,dumbbell snatch,11,11,reps,50,35,lb
+574,Robert Comley,EMOM,28 minutes,False,2,4,squat hold,x,x,seconds,0,0,lb
+574,Robert Comley,EMOM,28 minutes,False,2,4,row,11,11,calories,0,0,lb
+574,Robert Comley,EMOM,28 minutes,False,2,4,rest,x,x,seconds,0,0,lb
+574,Robert Comley,EMOM,28 minutes,False,3,1,burpee,20,20,reps,0,0,lb
+643,Prince Philip,EMOM,None,False,1,x,squat jump,10,10,reps,10,6,kg
+643,Prince Philip,EMOM,None,False,1,x,hand release push-up,6,6,reps,10,6,kg
+643,Prince Philip,EMOM,None,False,1,x,up-down,21,21,reps,10,6,kg
+643,Prince Philip,EMOM,None,False,1,x,burpee,max,max,reps,10,6,kg
+670,Melt Programming Metcon 10/03/2023,EMOM,42 minutes,False,1,7,row,14,14,calories,0,0,lb
+670,Melt Programming Metcon 10/03/2023,EMOM,42 minutes,False,1,7,plank,50,50,seconds,0,0,lb
+670,Melt Programming Metcon 10/03/2023,EMOM,42 minutes,False,1,7,bike,14,14,calories,0,0,lb
+670,Melt Programming Metcon 10/03/2023,EMOM,42 minutes,False,1,7,pull-up,5,5,reps,0,0,lb
+670,Melt Programming Metcon 10/03/2023,EMOM,42 minutes,False,1,7,push-up,10,10,reps,0,0,lb
+670,Melt Programming Metcon 10/03/2023,EMOM,42 minutes,False,1,7,air squat,15,15,reps,0,0,lb
+670,Melt Programming Metcon 10/03/2023,EMOM,42 minutes,False,1,7,run,200,200,meters,0,0,lb
+670,Melt Programming Metcon 10/03/2023,EMOM,42 minutes,False,1,7,rest,1,1,minutes,0,0,lb
+713,Thor,EMOM,21 minutes,False,1,7,chest-to-bar pull-ups,8-10-12-14-16-18-20,8-10-12-14-16-18-20,reps,0,0,lb
+713,Thor,EMOM,21 minutes,False,1,7,devil press,4-5-6-7-8-10-12,4-5-6-7-8-10-12,reps,2x35,2x20,lb
+713,Thor,EMOM,21 minutes,False,1,7,chest-to-bar pull-ups,8-10-12-14-16-18-20,8-10-12-14-16-18-20,reps,0,0,lb
+713,Thor,EMOM,21 minutes,False,1,7,devil press,4-5-6-7-8-10-12,4-5-6-7-8-10-12,reps,2x35,2x20,lb
+714,Melt Programming Metcon 11/27/2023,EMOM,27 minutes,False,1,3,barbell thruster,6,6,reps,95,65,lb
+714,Melt Programming Metcon 11/27/2023,EMOM,27 minutes,False,1,3,barbell deadlift,12,12,reps,95,65,lb
+714,Melt Programming Metcon 11/27/2023,EMOM,27 minutes,False,1,3,row,18,18,calories,0,0,lb
+714,Melt Programming Metcon 11/27/2023,EMOM,27 minutes,False,2,3,barbell power clean and press,6,6,reps,95,65,lb
+714,Melt Programming Metcon 11/27/2023,EMOM,27 minutes,False,2,3,barbell hang clean,12,12,reps,95,65,lb
+714,Melt Programming Metcon 11/27/2023,EMOM,27 minutes,False,2,3,bike erg,18,18,calories,0,0,lb
+714,Melt Programming Metcon 11/27/2023,EMOM,27 minutes,False,3,3,barbell front squat,6,6,reps,95,65,lb
+714,Melt Programming Metcon 11/27/2023,EMOM,27 minutes,False,3,3,barbell push press,12,12,reps,95,65,lb
+714,Melt Programming Metcon 11/27/2023,EMOM,27 minutes,False,3,3,row,18,18,calories,0,0,lb
+746,Cardio Abs One,EMOM,18 minutes,False,1,2,bike,20,14,calories,0,0,lb
+746,Cardio Abs One,EMOM,18 minutes,False,1,2,hollow flutter kicks,40,40,reps,0,0,lb
+746,Cardio Abs One,EMOM,18 minutes,False,1,2,row,20,16,calories,0,0,lb
+746,Cardio Abs One,EMOM,18 minutes,False,1,2,scissors,40,40,reps,0,0,lb
+746,Cardio Abs One,EMOM,18 minutes,False,1,2,run,200,200,meters,0,0,lb
+746,Cardio Abs One,EMOM,18 minutes,False,1,2,lying straight leg raise,20,20,reps,0,0,lb
+848,Jump Around,EMOM,15 minutes,True,1,5,alternating dumbbell snatch / overhead press,8,8,reps,x,x,lb
+848,Jump Around,EMOM,15 minutes,True,1,5,alternating dumbbell snatch / overhead press,8,8,reps,x,x,lb
+848,Jump Around,EMOM,15 minutes,True,1,5,double-unders,50,50,reps,0,0,lb
+880,Drop and Give Me Twenty,EMOM,None,False,1,max,push-up,20,20,reps,0,0,lb
+912,Antipolis Home WOD 75,E3MOM,30 minutes,False,1,10,dumbbell man maker,5,5,reps,2x50,2x35,lb
+912,Antipolis Home WOD 75,E3MOM,30 minutes,False,1,10,gorilla burpee,8,8,reps,0,0,lb
+944,EMOM 100's (Handstand Push-ups),EMOM,None,False,1,x,strict handstand push-up,max,max,reps,0,0,lb
+944,EMOM 100's (Handstand Push-ups),EMOM,None,False,1,x,double-under,50,50,reps,0,0,lb
+945,Living Room Mash 34,EMOM,None,False,1,max,lunge,round_number,round_number,reps,0,0,lb
+945,Living Room Mash 34,EMOM,None,False,1,max,air squat,round_number,round_number,reps,0,0,lb
+972,Kong,For time,None,False,1,1,kettlebell alternating arm swing,300,300,reps,x,x,lb
+972,Kong,For time,None,False,2,x,burpee,5,5,reps,0,0,lb
+984,Chief John Sing,EMOM,10 minutes,False,1,2,renegade row,max,max,reps,50,35,lb
+984,Chief John Sing,EMOM,10 minutes,False,1,2,push-up,max,max,reps,0,0,lb
+984,Chief John Sing,EMOM,10 minutes,False,1,2,mountain climber,max,max,reps,0,0,lb
+984,Chief John Sing,EMOM,10 minutes,False,1,2,air squat,max,max,reps,0,0,lb
+984,Chief John Sing,EMOM,10 minutes,False,1,2,curl to overhead press,max,max,reps,50,35,lb
+990,GymWOD #60,EMOM,25 minutes,False,1,5,front squat,5,5,reps,x,x,lb
+990,GymWOD #60,EMOM,25 minutes,False,2,5,sit-up,20,20,reps,0,0,lb
+990,GymWOD #60,EMOM,25 minutes,False,3,5,power clean,5,5,reps,x,x,lb
+990,GymWOD #60,EMOM,25 minutes,False,4,5,push-up,20,20,reps,0,0,lb
+990,GymWOD #60,EMOM,25 minutes,False,5,5,bent over row,10,10,reps,x,x,lb
+1001,Rinse 'n' Repeat,EMOM,16 minutes,False,1,8,swim,50,50,yards,0,0,lb
+1001,Rinse 'n' Repeat,EMOM,16 minutes,False,1,8,ski erg,8-10-12-14-16-18-max-max,8-10-12-14-16-18-max-max,calories,0,0,lb
+1027,Countdown,EMOM,10 minutes,False,1,1,box jumps,15,15,reps,0,0,kg
+1027,Countdown,EMOM,10 minutes,False,1,1,snatch,5,5,reps,60,40,kg
+1027,Countdown,EMOM,10 minutes,False,2,1,box jumps,15,15,reps,0,0,kg
+1027,Countdown,EMOM,10 minutes,False,2,1,snatch,5,5,reps,70,50,kg
+1027,Countdown,EMOM,10 minutes,False,3,1,box jumps,15,15,reps,0,0,kg
+1027,Countdown,EMOM,10 minutes,False,3,1,snatch,5,5,reps,80,55,kg
+1027,Countdown,EMOM,10 minutes,False,4,1,box jumps,15,15,reps,0,0,kg
+1027,Countdown,EMOM,10 minutes,False,4,1,snatch,5,5,reps,90,60,kg
+1027,Countdown,EMOM,10 minutes,False,5,1,box jumps,15,15,reps,0,0,kg
+1027,Countdown,EMOM,10 minutes,False,5,1,snatch,5,5,reps,100,65,kg
+1117,Kill the Thruster,EMOM,None,False,1,max,row,100,100,meters,0,0,kg
+1117,Kill the Thruster,EMOM,None,False,1,max,thruster,round_number,round_number,reps,42.5,30,kg
+1344,EMOM with buy-in/cash-out,EMOM,None,False,1,1,burpee,50,50,reps,0,0,lb
+1344,EMOM with buy-in/cash-out,EMOM,None,False,2,5,run,150,150,meters,0,0,lb
+1344,EMOM with buy-in/cash-out,EMOM,None,False,2,5,pull-up,10,10,reps,0,0,lb
+1344,EMOM with buy-in/cash-out,EMOM,None,False,2,5,row,300,300,meters,0,0,lb
+1344,EMOM with buy-in/cash-out,EMOM,None,False,2,5,sit-up,20,20,reps,0,0,lb
+1344,EMOM with buy-in/cash-out,EMOM,None,False,3,1,box jump over,50,50,reps,0,0,lb
+603,G force,EMOM,20 minutes,False,1,5,windbike,20,15,calories,0,0,lb
+603,G force,EMOM,20 minutes,False,1,5,rest,1,1,minutes,0,0,lb
+603,G force,EMOM,20 minutes,False,1,5,single arm dumbbell deadlift,12,12,reps,50,35,lb
+603,G force,EMOM,20 minutes,False,1,5,single arm dumbbell power clean,12,12,reps,50,35,lb
+603,G force,EMOM,20 minutes,False,1,5,single arm dumbbell push jerk,6,6,reps,50,35,lb
+603,G force,EMOM,20 minutes,False,1,5,rest,1,1,minutes,0,0,lb
+98,Hero wod - 1lt Derek Hines,EMOM,None,True,1,1,push-up,50,50,reps,0,0,lb
+98,Hero wod - 1lt Derek Hines,EMOM,None,True,1,1,sit-up,50,50,reps,0,0,lb
+98,Hero wod - 1lt Derek Hines,EMOM,None,True,1,1,air squat,50,50,reps,0,0,lb
+98,Hero wod - 1lt Derek Hines,EMOM,None,True,2,25,shuttle run,2x50,2x50,meters,0,0,lb
+98,Hero wod - 1lt Derek Hines,EMOM,None,True,2,25,plank hold,N/A,N/A,seconds,0,0,lb
+98,Hero wod - 1lt Derek Hines,EMOM,None,True,3,1,air squat,50,50,reps,0,0,lb
+98,Hero wod - 1lt Derek Hines,EMOM,None,True,3,1,sit-up,50,50,reps,0,0,lb
+98,Hero wod - 1lt Derek Hines,EMOM,None,True,3,1,push-up,50,50,reps,0,0,lb
+974,Melt Programming Metcon 11/07/2023,EMOM,30 minutes,False,1,3,barbell power clean,5,5,reps,155,105,lb
+974,Melt Programming Metcon 11/07/2023,EMOM,30 minutes,False,1,3,air bike,10,10,calories,0,0,lb
+974,Melt Programming Metcon 11/07/2023,EMOM,30 minutes,False,1,3,burpee,15,15,reps,0,0,lb
+974,Melt Programming Metcon 11/07/2023,EMOM,30 minutes,False,1,3,barbell back squat,10,10,reps,155,105,lb
+974,Melt Programming Metcon 11/07/2023,EMOM,30 minutes,False,1,3,barbell push jerk,5,5,reps,155,105,lb
+974,Melt Programming Metcon 11/07/2023,EMOM,30 minutes,False,2,3,barbell power clean,3,3,reps,155,105,lb
+974,Melt Programming Metcon 11/07/2023,EMOM,30 minutes,False,2,3,air bike,6,6,calories,0,0,lb
+974,Melt Programming Metcon 11/07/2023,EMOM,30 minutes,False,2,3,burpee,9,9,reps,0,0,lb
+974,Melt Programming Metcon 11/07/2023,EMOM,30 minutes,False,2,3,barbell back squat,6,6,reps,155,105,lb
+974,Melt Programming Metcon 11/07/2023,EMOM,30 minutes,False,2,3,barbell push jerk,3,3,reps,155,105,lb
+1041,Melt Programming Metcon 12/05/2023,EMOM,30 min,False,1,6,echo bike,12,12,calories,0,0,lb
+1041,Melt Programming Metcon 12/05/2023,EMOM,30 min,False,1,6,dumbbell hang clean-and-jerk,12,12,reps,50,30,lb
+1041,Melt Programming Metcon 12/05/2023,EMOM,30 min,False,1,6,wall walk,3,3,reps,0,0,lb
+1041,Melt Programming Metcon 12/05/2023,EMOM,30 min,False,1,6,dumbbell push-up,12,12,reps,0,0,lb
+1041,Melt Programming Metcon 12/05/2023,EMOM,30 min,False,1,6,row,12,12,calories,0,0,lb
+1106,Living Room Mash 38,EMOM,None,False,1,max,push-up,round_number,round_number,reps,0,0,lb
+1106,Living Room Mash 38,EMOM,None,False,1,max,V-up,round_number,round_number,reps,0,0,lb
+1022,Corgi,EMOM,18 minutes,False,1,6,dumbbell floor presses,30,30,seconds,50,35,lb
+1022,Corgi,EMOM,18 minutes,False,1,6,sumo deadlifts,30,30,seconds,225,155,lb
+1022,Corgi,EMOM,18 minutes,False,1,6,rest,1,1,minutes,0,0,lb
+1256,Wod Hunter Beep Test,EMOM,None,False,1,10,thruster,5,5,reps,2x22,2x15,kg
+1256,Wod Hunter Beep Test,EMOM,None,False,1,10,sumo deadlift high-pull,5,5,reps,2x22,2x15,kg
+1256,Wod Hunter Beep Test,EMOM,None,False,1,10,dumbell_hang_clean,5,5,reps,2x22,2x15,kg
+1256,Wod Hunter Beep Test,EMOM,None,False,1,10,burpee,5,5,reps,0,0,kg
+1256,Wod Hunter Beep Test,EMOM,None,False,2,max,thruster,5+round_number,5+round_number,reps,2x22,2x15,kg
+1256,Wod Hunter Beep Test,EMOM,None,False,2,max,sumo deadlift high-pull,5+round_number,5+round_number,reps,2x22,2x15,kg
+1256,Wod Hunter Beep Test,EMOM,None,False,2,max,dumbell hang clean,5+round_number,5+round_number,reps,2x22,2x15,kg
+1256,Wod Hunter Beep Test,EMOM,None,False,2,max,burpee,5+round_number,5+round_number,reps,0,0,kg
+201,WOD - Coach Ivan 05/03/23,EMOM,30 minutes,False,1,30,pull-up/ring row,5,5,reps,0,0,lb
+201,WOD - Coach Ivan 05/03/23,EMOM,30 minutes,False,1,30,push-ups,10,10,reps,0,0,lb
+201,WOD - Coach Ivan 05/03/23,EMOM,30 minutes,False,1,30,squats,15,15,reps,0,0,lb
+201,WOD - Coach Ivan 05/03/23,EMOM,30 minutes,False,2,N/A,burpees,5,5,reps,0,0,lb
+820,Bam Bam,EMOM,10 minutes,False,1,5,burpee,15,15,reps,0,0,kg
+820,Bam Bam,EMOM,10 minutes,False,1,5,russian kettlebell swing,30,30,reps,24,16,kg
+355,Evil EMOM,EMOM,14 minutes,False,1,7,thruster,10,10,reps,95,65,lb
+355,Evil EMOM,EMOM,14 minutes,False,1,7,kettlebell swing,20,20,reps,54,35,lb
+1060,Morning chalk up,For total reps,None,False,1,5,power clean,5,5,reps,135,95,lb
+1060,Morning chalk up,For total reps,None,False,1,5,wall ball shot,20,20,reps,20,14,lb
+875,Edward White,EMOM,23 minutes,False,1,23,deadlift,3,3,reps,230,160,lb
+875,Edward White,EMOM,23 minutes,False,1,23,strict pull-up,5,5,reps,0,0,lb
+1266,Thomas Hetzel,EMOM,None,False,1,max,thruster,round_number,round_number,reps,135,95,lb
+1266,Thomas Hetzel,EMOM,None,False,1,max,burpee,round_number,round_number,reps,0,0,lb
